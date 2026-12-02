@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Giovedì 3 dicembre 2026 · 6,4% · DigitalizzazionePA
+Articolo: https://www.digitalizzazionenellapa.it/casa-connessa-energia-smart-italia-europa/ (da programmare per il 3/12 alle 00:01)
+Verifica Eurostat (isoc_iiot_use, I_IOT_DEM2 = uso negli ultimi 3 mesi di un sistema connesso per la gestione dell'energia domestica, persone 16-74 anni, PC_IND, aggiornato 17/04/2026): Italia 2024 = 6,37, nessun flag; UE-27 = 14,22. Italia 23ª su 27 (più alti Paesi Bassi 72,0, Irlanda 28,1, Svezia 20,5; più bassi Malta 6,3, Polonia 5,6, Romania 3,7, Bulgaria 2,5). Elettrodomestici connessi 6,4 / 12,8 (26ª, dietro solo la Grecia 6,2); sicurezza 11,2 / 11,8; assistenti virtuali 18,1 / 16,0; auto connessa 16,6 / 10,5 (4ª); almeno un sistema domestico (I_IOT_DOM2) 28,6 / 33,0. Età 65-74: 2,9 / 9,0; 35-44: 9,6 / 18,5. Indicatori in questa forma dal 2024: nessuna serie storica. CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quanti italiani gestiscono l'energia di casa con termostati, contatori o luci connessi a internet? Nel 2024 il 6,4% delle persone tra 16 e 74 anni, contro il 14,2% della media UE: meno della metà, e 23° posto su 27 Paesi.
+
+Un secondo dato: sull'auto con connessione integrata, invece, siamo sopra la media europea, 16,6% contro 10,5%. Il ritardo è sulla casa, non sui dispositivi connessi in generale.
+
+L'analisi completa di DigitalizzazionePA, su dati Eurostat 2024:
+https://www.digitalizzazionenellapa.it/casa-connessa-energia-smart-italia-europa/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #TransizioneDigitale #SmartHome #Eurostat
+
+===== b) INSTAGRAM =====
+Quanti italiani gestiscono l'energia di casa con termostati, contatori o luci connessi a internet? Nel 2024 il 6,4% delle persone tra 16 e 74 anni, contro il 14,2% della media UE. Sull'auto connessa, invece, siamo sopra la media: 16,6% contro 10,5%.
+
+Fonte: Eurostat (isoc_iiot_use), 2024 · analisi completa su digitalizzazionenellapa.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #SmartHome #TransizioneDigitale #Energia #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 6,4%
+Nel 2024 solo il 6,4% degli italiani tra 16 e 74 anni ha usato termostati, contatori o luci connessi per gestire l'energia di casa (UE 14,2%).
+👉 https://www.digitalizzazionenellapa.it/casa-connessa-energia-smart-italia-europa/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: digitalizzazionenellapa.it/casa-connessa-energia-smart-italia-europa/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+I dati sono del 2024 (l'indagine sull'Internet delle cose si ripete ogni due anni) e non hanno una serie storica confrontabile. L'indicatore misura l'uso dichiarato dalle persone, non la presenza dei dispositivi in casa né il loro effetto sui consumi. La media UE è alzata dal valore molto distante dei Paesi Bassi (72,0%): il confronto con Germania (14,7%), Francia (14,6%) e Spagna (15,2%) è comunque simile.
