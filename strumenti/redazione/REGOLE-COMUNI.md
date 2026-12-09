@@ -12,6 +12,8 @@ Le regole del singolo sito sono nel file `<dominio>.md` di questa cartella e si 
   `/?rest_route=/wp/v2/posts&status=publish,future,draft&context=edit&per_page=10&_fields=id,date,status,slug,title`.
   Se c'è già un articolo per il giorno di uscita (pubblicato, programmato o in bozza), NON crearne un altro.
   Stesso controllo per lo slug.
+  Un articolo pubblicato in recupero di un'uscita precedente NON conta per la cadenza dell'uscita successiva
+  (decisione di Andrea del 09/12/2026: l'obiettivo è non lasciare vuoto il giorno di uscita).
 
 ## Accesso
 - Solo utente WordPress «redazione» (ruolo Editore), sessione già aperta da Andrea nel browser integrato di Claude

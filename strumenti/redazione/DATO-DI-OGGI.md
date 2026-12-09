@@ -49,21 +49,31 @@ In `…/SITI WEB - Troisi Ricerche/ildatoetratto.it/dato-di-oggi/<aaaa-mm-gg>/`:
 oppure device_commit_files con stagedPath sotto /mnt/user-data/outputs/).
 
 ## 6. Programmazione social per le 06:50 del giorno di uscita
-Andrea deve solo scegliere video.mp4 due volte (finestra file del Mac: non si può comandare, non cercare altre vie).
-Prima di chiedere il clic: `tabs_context`; se il pannello del browser è nascosto chiedigli Cmd+Shift+B.
+Decisione di Andrea del 09/12/2026: «fai sempre tutto tu». NON chiedere clic ad Andrea: il video lo carica Claude.
+Browser: Claude in Chrome (Chrome di Andrea, già collegato a Business Suite e LinkedIn). `tabs_context_mcp`, poi schede nuove.
+Video da caricare: copia in /mnt/user-data/outputs/dato-<aaaa-mm-gg>/video.mp4 (stessa che va sul Mac).
+Come caricare senza aprire la finestra file del Mac (provato il 09/12/2026):
+  1. Prima di cliccare il pulsante del video, con javascript_tool intercetta il clic sull'input file:
+     `const oc=HTMLInputElement.prototype.click; HTMLInputElement.prototype.click=function(){ if(this.type==='file'){ this.setAttribute('data-cc-file','1'); if(!this.isConnected){this.style.display='none';document.body.appendChild(this);} return; } return oc.call(this); };`
+     (stessa cosa per `showPicker`).
+  2. Clicca il pulsante (Business Suite: «Aggiungi video» con `element.click()` via JS; LinkedIn: icona immagine con clic normale).
+  3. `find` → l'input file nascosto → `file_upload` con il percorso del video (< 10 MB).
 a) INSTAGRAM + FACEBOOK (un solo Reel) – scheda 1:
    https://business.facebook.com/latest/reels_composer?asset_id=112947764837&business_id=4521979151462744 ;
-   «Pubblica su» = «Troisi Ricerche e troisiricerche»; clic nel campo «Testo» e digita la didascalia b).
-   Chiedi ad Andrea «Aggiungi video» → video.mp4; al suo «fatto» controlla che il testo ci sia, Avanti → Avanti;
-   «Remix e uso dell'audio originale» = «Non consentire»; scegli «Programma» (NON «Condividi ora»): data = giorno di uscita,
-   ora 06:50 (campi con clic e frecce Su/Giù; fuso Europe/Vienna = Roma); screenshot di controllo; «Programma».
-   Verifica in Contenuti › Programmati. Mai «Metti in evidenza».
+   «Pubblica su» = «Troisi Ricerche e troisiricerche»; carica il video come sopra (attendi 100%); clic nel campo «Testo»
+   e digita la didascalia b) (chiudi i suggerimenti hashtag con un clic fuori); Avanti → Avanti;
+   «Remix e uso dell'audio originale» = «Non consentire»; in alto «Programma» (NON «Condividi ora»): per Facebook E Instagram
+   data = giorno di uscita dal calendario, ora 06:50 (clic sulle ore e frecce Giù/Su, poi sui minuti; fuso Europe/Vienna = Roma);
+   zoom di controllo; «Programma». Verifica in https://business.facebook.com/latest/posts/scheduled_posts?asset_id=112947764837&business_id=4521979151462744
+   (due righe, FB e IG, con la data di uscita). Mai «Metti in evidenza»/«Promuovi».
 b) LINKEDIN – scheda 2 (MAI nella stessa scheda di Business Suite):
    https://www.linkedin.com/company/1590415/admin/page-posts/published/?share=true ; clic su «Di cosa vorresti parlare?»
-   e digita il testo a); rimuovi l'anteprima del link (X); icona immagine → chiedi ad Andrea «Carica dal computer» → video.mp4;
-   al «fatto»: Avanti; NON «Pubblica»: icona orologio → data giorno di uscita, ora 06:50 (triple_click, Backspace ×15,
-   scrivi 06:50) → Avanti → «Programma». Verifica con «Visualizza tutti i post programmati».
-Se Andrea scrive «ferma», non programmare; se chiede correzioni, rifai e rimanda l'anteprima.
+   e digita il testo a); rimuovi l'anteprima del link (X) se compare; intercetta l'input, icona immagine, `file_upload`;
+   Editor → Avanti; NON «Pubblica»: icona orologio → Data (si apre un calendario: clic sul giorno), Ora (triple_click,
+   Backspace ×15, scrivi 06:50, clic sul titolo e controlla la riga in alto «<gio> <g> <mese>, 06:50») → Avanti → «Programma».
+   Verifica: composer vuoto → orologio → «Visualizza tutti i post programmati» → «Pubblicazione: <gio>, <g> <mese> - 06:50» senza errore.
+Se Chrome non è collegato o un sito chiede il login: non inserire credenziali, scrivilo ad Andrea e passa oltre.
+Se Andrea scrive «ferma», non programmare; se chiede correzioni, rifai.
 
 ## 7. Commenti ai post USCITI STAMATTINA (stesso turno, prima di tutto il resto)
 Testi nella sezione d) di `dato-di-oggi/<oggi>/testi.txt`. Se nel LEGGIMI.txt di oggi risultano già «commenti aggiunti», salta.
