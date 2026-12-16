@@ -107,6 +107,15 @@
   "stato": "pubblicato",
   "titolo": "Imparare online: il 56,4% dei giovani italiani usa materiali didattici in rete"
  },
+ "https://www.benesseredigitalegiovani.it/giovani-assistenti-vocali-oggetti-connessi-2024/": {
+  "data": "2026-11-28",
+  "doi": "10.5281/zenodo.25279075",
+  "file": "troisi-benesseredigitalegiovani-2026-11-28-166.pdf",
+  "id": 25279075,
+  "portale": "Benessere Digitale Giovani",
+  "stato": "bozza",
+  "titolo": "Assistenti vocali: li usa il 27,2% dei giovani italiani, contro il 22,8% in UE"
+ },
  "https://www.benesseredigitalegiovani.it/giovani-attivita-fisica-italia-europa/": {
   "data": "2026-08-29",
   "doi": "10.5281/zenodo.23420144",
@@ -143,6 +152,24 @@
   "stato": "pubblicato",
   "titolo": "Salute mentale: un giovane italiano su quattro cerca informazioni online"
  },
+ "https://www.benesseredigitalegiovani.it/giovani-informazioni-sicurezza-prodotti-2025/": {
+  "data": "2026-11-21",
+  "doi": "10.5281/zenodo.25278958",
+  "file": "troisi-benesseredigitalegiovani-2026-11-21-162.pdf",
+  "id": 25278958,
+  "portale": "Benessere Digitale Giovani",
+  "stato": "bozza",
+  "titolo": "Sicurezza dei prodotti: il 27,2% dei giovani italiani cerca informazioni online, contro il 36,2% in UE"
+ },
+ "https://www.benesseredigitalegiovani.it/giovani-intelligenza-artificiale-generativa-2025/": {
+  "data": "2026-12-12",
+  "doi": "10.5281/zenodo.25279232",
+  "file": "troisi-benesseredigitalegiovani-2026-12-12-172.pdf",
+  "id": 25279232,
+  "portale": "Benessere Digitale Giovani",
+  "stato": "bozza",
+  "titolo": "Intelligenza artificiale generativa: l’ha usata il 47,2% dei giovani italiani, contro il 63,8% in UE"
+ },
  "https://www.benesseredigitalegiovani.it/giovani-intelligenza-artificiale-generativa-uso/": {
   "data": "2026-06-13",
   "doi": "10.5281/zenodo.23419579",
@@ -160,6 +187,15 @@
   "portale": "Benessere Digitale Giovani",
   "stato": "pubblicato",
   "titolo": "L’IA per studiare: la usa il 32,3% dei giovani italiani"
+ },
+ "https://www.benesseredigitalegiovani.it/giovani-internet-banking-2025/": {
+  "data": "2026-10-31",
+  "doi": "10.5281/zenodo.25278493",
+  "file": "troisi-benesseredigitalegiovani-2026-10-31-151.pdf",
+  "id": 25278493,
+  "portale": "Benessere Digitale Giovani",
+  "stato": "bozza",
+  "titolo": "Internet banking: lo usa il 45,9% dei giovani italiani, contro il 68,3% in UE"
  },
  "https://www.benesseredigitalegiovani.it/giovani-internet-ogni-giorno-italia-europa/": {
   "data": "2026-03-28",
@@ -242,6 +278,15 @@
   "stato": "pubblicato",
   "titolo": "Cercare lavoro online: lo fa il 24,3% dei giovani italiani, contro il 30,3% in UE"
  },
+ "https://www.benesseredigitalegiovani.it/giovani-servizi-pubblici-online-2025/": {
+  "data": "2026-11-07",
+  "doi": "10.5281/zenodo.25278715",
+  "file": "troisi-benesseredigitalegiovani-2026-11-07-155.pdf",
+  "id": 25278715,
+  "portale": "Benessere Digitale Giovani",
+  "stato": "bozza",
+  "titolo": "Servizi pubblici online: li usa il 31,4% dei giovani italiani, contro il 52,8% in UE"
+ },
  "https://www.benesseredigitalegiovani.it/giovani-social-network-italia-ultima-europa/": {
   "data": "2026-04-11",
   "doi": "10.5281/zenodo.23419150",
@@ -250,6 +295,15 @@
   "portale": "Benessere Digitale Giovani",
   "stato": "pubblicato",
   "titolo": "Social network: i giovani italiani sono i meno attivi d’Europa"
+ },
+ "https://www.benesseredigitalegiovani.it/giovani-vendite-online-2025/": {
+  "data": "2026-11-14",
+  "doi": "10.5281/zenodo.25278819",
+  "file": "troisi-benesseredigitalegiovani-2026-11-14-159.pdf",
+  "id": 25278819,
+  "portale": "Benessere Digitale Giovani",
+  "stato": "bozza",
+  "titolo": "Vendere online: lo fa il 25,1% dei giovani italiani, contro il 27,1% in UE"
  },
  "https://www.benesseredigitalegiovani.it/giovani-verifica-notizie-online/": {
   "data": "2026-05-16",
@@ -323,6 +377,15 @@
   "stato": "pubblicato",
   "titolo": "Tempo schermo e benessere dei giovani: cosa dice la ricerca nel 2026"
  },
+ "https://www.benessereorganizzativo.it/anzianita-lavoro-stesso-datore-italia-europa-2025/": {
+  "data": "2026-11-25",
+  "doi": "10.5281/zenodo.25279030",
+  "file": "troisi-benessereorganizzativo-2026-11-25-131.pdf",
+  "id": 25279030,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Stesso datore di lavoro da 10 anni o più: in Italia il 48,8% dei dipendenti, contro il 41,4% della UE"
+ },
  "https://www.benessereorganizzativo.it/autonomia-sul-lavoro-italia-europa/": {
   "data": "2026-04-15",
   "doi": "10.5281/zenodo.23419163",
@@ -395,6 +458,15 @@
   "stato": "pubblicato",
   "titolo": "Donne manager: in Italia sono il 29,0% dei dirigenti, contro il 36,4% in Europa"
  },
+ "https://www.benessereorganizzativo.it/durata-vita-lavorativa-italia-europa-2025/": {
+  "data": "2026-11-04",
+  "doi": "10.5281/zenodo.25278631",
+  "file": "troisi-benessereorganizzativo-2026-11-04-121.pdf",
+  "id": 25278631,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Vita lavorativa: in Italia dura in media 33,0 anni, quattro e mezzo meno che in Europa"
+ },
  "https://www.benessereorganizzativo.it/eta-dipendenti-pubblica-amministrazione-italia-2025/": {
   "data": "2026-07-15",
   "doi": "10.5281/zenodo.23419808",
@@ -440,6 +512,15 @@
   "stato": "pubblicato",
   "titolo": "Formazione in azienda: il 68,9% delle imprese italiane forma il personale, più della media europea"
  },
+ "https://www.benessereorganizzativo.it/forze-lavoro-potenziali-italia-europa-2025/": {
+  "data": "2026-11-11",
+  "doi": "10.5281/zenodo.25278764",
+  "file": "troisi-benessereorganizzativo-2026-11-11-125.pdf",
+  "id": 25278764,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Disponibili a lavorare ma senza cercare: in Italia sono il 7,0% delle forze di lavoro allargate, il valore più alto della UE"
+ },
  "https://www.benessereorganizzativo.it/infortuni-lavoro-settori-2024-sanita-pa/": {
   "data": "2026-07-08",
   "doi": "10.5281/zenodo.23419779",
@@ -457,6 +538,15 @@
   "portale": "Benessere Organizzativo",
   "stato": "pubblicato",
   "titolo": "Morti sul lavoro: l’Italia ha un tasso di 2,59 ogni 100mila occupati, più alto della media europea (2,09)"
+ },
+ "https://www.benessereorganizzativo.it/infortuni-mortali-lavoro-italia-europa-2024/": {
+  "data": "2026-10-28",
+  "doi": "10.5281/zenodo.25278246",
+  "file": "troisi-benessereorganizzativo-2026-10-28-118.pdf",
+  "id": 25278246,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Morti sul lavoro nel 2024: in Italia 2,61 ogni 100mila occupati, contro 2,10 in Europa"
  },
  "https://www.benessereorganizzativo.it/infortuni-sul-lavoro-italia-europa-2023/": {
   "data": "2026-05-06",
@@ -494,6 +584,15 @@
   "stato": "pubblicato",
   "titolo": "Lavorare dopo i 55 anni: in Italia è occupato il 61,2% delle persone tra 55 e 64 anni, quasi il doppio di vent’anni fa"
  },
+ "https://www.benessereorganizzativo.it/lavoratori-poveri-rischio-poverta-italia-europa-2025/": {
+  "data": "2026-12-09",
+  "doi": "10.5281/zenodo.25279204",
+  "file": "troisi-benessereorganizzativo-2026-12-09-138.pdf",
+  "id": 25279204,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Lavoratori poveri: in Italia è a rischio di povertà il 10,2% degli occupati, contro l’8,3% della media UE"
+ },
  "https://www.benessereorganizzativo.it/lavoro-a-turni-italia-europa-2025/": {
   "data": "2026-06-10",
   "doi": "10.5281/zenodo.23419556",
@@ -529,6 +628,15 @@
   "portale": "Benessere Organizzativo",
   "stato": "pubblicato",
   "titolo": "Lavoro serale e notturno: in Italia riguarda abitualmente il 9,2% e il 4,2% degli occupati"
+ },
+ "https://www.benessereorganizzativo.it/occupazione-madri-figli-piccoli-italia-europa-2025/": {
+  "data": "2026-12-02",
+  "doi": "10.5281/zenodo.25279145",
+  "file": "troisi-benessereorganizzativo-2026-12-02-135.pdf",
+  "id": 25279145,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Madri con figli piccoli: in Italia lavora il 57,8%, contro il 70,1% della media UE"
  },
  "https://www.benessereorganizzativo.it/orari-lunghi-49-ore-italia-europa-2025/": {
   "data": "2026-09-30",
@@ -575,6 +683,15 @@
   "stato": "pubblicato",
   "titolo": "Problemi di salute causati dal lavoro: li dichiara il 5,4% degli italiani, la metà della media europea"
  },
+ "https://www.benessereorganizzativo.it/responsabilita-cura-italia-europa-2025/": {
+  "data": "2026-12-16",
+  "doi": "10.5281/zenodo.25279297",
+  "file": "troisi-benessereorganizzativo-2026-12-16-142.pdf",
+  "id": 25279297,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Responsabilità di cura: in Italia ce l’ha il 30,7% delle persone tra 18 e 64 anni, contro il 38,1% della media UE"
+ },
  "https://www.benessereorganizzativo.it/rischi-psicosociali-dimensione-azienda-settore/": {
   "data": "2026-10-07",
   "doi": "10.5281/zenodo.23420346",
@@ -592,6 +709,15 @@
   "portale": "Benessere Organizzativo",
   "stato": "pubblicato",
   "titolo": "Rischi psicosociali: il 39,1% dei lavoratori italiani si dichiara esposto, contro il 44,6% in Europa"
+ },
+ "https://www.benessereorganizzativo.it/secondo-lavoro-occupati-italia-europa-2025/": {
+  "data": "2026-11-18",
+  "doi": "10.5281/zenodo.25278887",
+  "file": "troisi-benessereorganizzativo-2026-11-18-128.pdf",
+  "id": 25278887,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Secondo lavoro: in Italia ce l’ha lo 0,8% degli occupati, cinque volte meno della media UE"
  },
  "https://www.benessereorganizzativo.it/soddisfazione-per-il-lavoro-italia-europa/": {
   "data": "2026-05-20",
@@ -738,6 +864,15 @@
   "stato": "pubblicato",
   "titolo": "L’Italia esporta anche servizi: 149,5 miliardi nel 2025. Il turismo compensa i deficit di trasporti e servizi alle imprese"
  },
+ "https://www.consulenzainternazionalizzazione.it/export-stati-uniti-gennaio-settembre-2026/": {
+  "data": "2026-11-26",
+  "doi": "10.5281/zenodo.25279048",
+  "file": "troisi-consulenzainternazionalizzazione-2026-11-26-154.pdf",
+  "id": 25279048,
+  "portale": "Consulenza Internazionalizzazione",
+  "stato": "bozza",
+  "titolo": "Export negli Stati Uniti, gennaio-settembre 2026: 53,8 miliardi (+2,6%). Crescono farmaceutica e macchinari, calano navi e bevande"
+ },
  "https://www.consulenzainternazionalizzazione.it/fondo-394-investimenti-ia-simest-2026/": {
   "data": "2026-10-01",
   "doi": "10.5281/zenodo.23420327",
@@ -764,6 +899,15 @@
   "portale": "Consulenza Internazionalizzazione",
   "stato": "pubblicato",
   "titolo": "Quante sono le imprese che esportano in Italia e quanto conta la dimensione"
+ },
+ "https://www.consulenzainternazionalizzazione.it/imprese-esportatrici-numero-mercati-diversificazione/": {
+  "data": "2026-10-29",
+  "doi": "10.5281/zenodo.25278378",
+  "file": "troisi-consulenzainternazionalizzazione-2026-10-29-146.pdf",
+  "id": 25278378,
+  "portale": "Consulenza Internazionalizzazione",
+  "stato": "bozza",
+  "titolo": "Esportatori italiani: il 39,1% vende in un solo Paese, ma vale il 2% dell’export"
  },
  "https://www.consulenzainternazionalizzazione.it/investimenti-diretti-esteri-multinazionali-italiane/": {
   "data": "2026-08-20",
@@ -800,6 +944,15 @@
   "portale": "Consulenza Internazionalizzazione",
   "stato": "pubblicato",
   "titolo": "I settori dell’export italiano nel 2025: farmaceutica e metalli trainano, moda, auto e raffinazione in calo"
+ },
+ "https://www.consulenzainternazionalizzazione.it/vendite-online-estero-imprese-italiane-europa/": {
+  "data": "2026-11-12",
+  "doi": "10.5281/zenodo.25278795",
+  "file": "troisi-consulenzainternazionalizzazione-2026-11-12-150.pdf",
+  "id": 25278795,
+  "portale": "Consulenza Internazionalizzazione",
+  "stato": "bozza",
+  "titolo": "Vendite online all’estero: le fa il 48,6% delle imprese italiane che vendono sul web, più della media UE"
  },
  "https://www.customerpa.it/2026/03/17/pa-online-italia-2025-eurostat/": {
   "data": "2026-03-17",
@@ -1089,6 +1242,78 @@
   "stato": "pubblicato",
   "titolo": "Strade: in Italia 51 morti per milione di abitanti, la media UE è 44. Dal 2019 il Nord migliora, il Sud peggiora"
  },
+ "https://www.customerpa.it/2026/10/27/riciclo-rifiuti-urbani-italia-europa-2024/": {
+  "data": "2026-10-27",
+  "doi": "10.5281/zenodo.25278084",
+  "file": "troisi-customerpa-2026-10-27-91.pdf",
+  "id": 25278084,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Rifiuti urbani: l’Italia ricicla il 52,3%, sopra la media UE. L’obiettivo europeo del 2025 è il 55%"
+ },
+ "https://www.customerpa.it/2026/11/03/spesa-pubblica-istruzione-sanita-italia-europa-2024/": {
+  "data": "2026-11-03",
+  "doi": "10.5281/zenodo.25278597",
+  "file": "troisi-customerpa-2026-11-03-94.pdf",
+  "id": 25278597,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Spesa pubblica: all’istruzione il 4,0% del PIL, quanto agli interessi sul debito. In Europa è il 4,7%"
+ },
+ "https://www.customerpa.it/2026/11/10/rinuncia-cure-dentistiche-italia-europa-2025/": {
+  "data": "2026-11-10",
+  "doi": "10.5281/zenodo.25278751",
+  "file": "troisi-customerpa-2026-11-10-98.pdf",
+  "id": 25278751,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Dentista: il 2,9% degli italiani rinuncia alle cure, quasi sempre per i costi. Tra i più poveri il 6,0%"
+ },
+ "https://www.customerpa.it/2026/11/17/asili-nido-bambini-sotto-3-anni-italia-europa-2025/": {
+  "data": "2026-11-17",
+  "doi": "10.5281/zenodo.25278874",
+  "file": "troisi-customerpa-2026-11-17-101.pdf",
+  "id": 25278874,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Asili nido: nel 2025 il 35,5% dei bambini sotto i 3 anni, 5,1 punti sotto la media UE"
+ },
+ "https://www.customerpa.it/2026/11/24/soddisfazione-tempi-servizi-comunali-citta-italiane-europa-2023/": {
+  "data": "2026-11-24",
+  "doi": "10.5281/zenodo.25279015",
+  "file": "troisi-customerpa-2026-11-24-105.pdf",
+  "id": 25279015,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Pratiche in Comune: a Roma solo il 16,9% è soddisfatto dei tempi. Su 66 città UE, le ultime tre sono italiane"
+ },
+ "https://www.customerpa.it/2026/12/01/siti-app-pa-difficili-da-usare-italia-europa-2024/": {
+  "data": "2026-12-01",
+  "doi": "10.5281/zenodo.25279131",
+  "file": "troisi-customerpa-2026-12-01-108.pdf",
+  "id": 25279131,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Siti e app della PA: il 12,1% degli italiani li trova difficili da usare. Dopo i 55 anni più che in Europa"
+ },
+ "https://www.customerpa.it/2026/12/08/medici-infermieri-italia-europa-2024/": {
+  "data": "2026-12-08",
+  "doi": "10.5281/zenodo.25279190",
+  "file": "troisi-customerpa-2026-12-08-115.pdf",
+  "id": 25279190,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Medici e infermieri: l’Italia è seconda in UE per medici, ma ha 1,2 infermieri per ognuno"
+ },
+ "https://www.customerpa.it/2026/12/15/investimenti-pubblici-italia-europa-2025/": {
+  "data": "2026-12-15",
+  "doi": "10.5281/zenodo.25279281",
+  "file": "troisi-customerpa-2026-12-15-119.pdf",
+  "id": 25279281,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Investimenti pubblici: nel 2025 l’Italia sale al 3,9% del PIL e raggiunge la media UE. Nel 2018 era al 2,2%"
+ },
  "https://www.dibattito-pubblico.it/2026/03/20/cittadinanza-attiva-italia-europa/": {
   "data": "2026-03-20",
   "doi": "10.5281/zenodo.23418999",
@@ -1376,6 +1601,60 @@
   "portale": "Dibattito Pubblico",
   "stato": "pubblicato",
   "titolo": "Auto in Italia: 709 ogni 1.000 abitanti nel 2025, il valore più alto dell’UE"
+ },
+ "https://www.dibattito-pubblico.it/2026/10/30/rifiuti-urbani-discarica-italia-europa-2024/": {
+  "data": "2026-10-30",
+  "doi": "10.5281/zenodo.25278450",
+  "file": "troisi-dibattito-pubblico-2026-10-30-72.pdf",
+  "id": 25278450,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Discarica: in Italia 75 kg di rifiuti urbani per abitante nel 2024, contro 106 nella media UE"
+ },
+ "https://www.dibattito-pubblico.it/2026/11/06/sovraffollamento-abitativo-italia-europa-2025/": {
+  "data": "2026-11-06",
+  "doi": "10.5281/zenodo.25278709",
+  "file": "troisi-dibattito-pubblico-2026-11-06-76.pdf",
+  "id": 25278709,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Case sovraffollate: in Italia ci vive il 24,3% della popolazione, contro il 16,8% della media UE"
+ },
+ "https://www.dibattito-pubblico.it/2026/11/13/investimenti-pubblici-pil-italia-europa-2025/": {
+  "data": "2026-11-13",
+  "doi": "10.5281/zenodo.25278810",
+  "file": "troisi-dibattito-pubblico-2026-11-13-80.pdf",
+  "id": 25278810,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Investimenti pubblici: in Italia il 3,9% del PIL nel 2025, come la media UE"
+ },
+ "https://www.dibattito-pubblico.it/2026/11/20/auto-elettriche-immatricolazioni-italia-europa-2025/": {
+  "data": "2026-11-20",
+  "doi": "10.5281/zenodo.25278935",
+  "file": "troisi-dibattito-pubblico-2026-11-20-83.pdf",
+  "id": 25278935,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Auto elettriche: in Italia il 6,1% delle nuove immatricolazioni nel 2025, contro il 17,3% della media UE"
+ },
+ "https://www.dibattito-pubblico.it/2026/11/27/emissioni-gas-serra-italia-europa-2024/": {
+  "data": "2026-11-27",
+  "doi": "10.5281/zenodo.25279063",
+  "file": "troisi-dibattito-pubblico-2026-11-27-87.pdf",
+  "id": 25279063,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Gas serra: in Italia −30,2% dal 1990 al 2024, contro il −38,0% della media UE"
+ },
+ "https://www.dibattito-pubblico.it/2026/12/11/tasso-circolarita-materiali-italia-europa-2025/": {
+  "data": "2026-12-11",
+  "doi": "10.5281/zenodo.25279220",
+  "file": "troisi-dibattito-pubblico-2026-12-11-90.pdf",
+  "id": 25279220,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Economia circolare: in Italia il 21,5% dei materiali viene dal riciclo, quasi il doppio della media UE"
  },
  "https://www.digitalizzazionenellapa.it/2026/03/19/competenze-digitali-di-base-italia-2025/": {
   "data": "2026-03-19",
@@ -1665,6 +1944,69 @@
   "stato": "pubblicato",
   "titolo": "Salute online: il 62,1% degli italiani cerca informazioni sanitarie su internet, sopra la media UE"
  },
+ "https://www.digitalizzazionenellapa.it/2026/10/29/corsi-online-formazione-internet-italia-europa/": {
+  "data": "2026-10-29",
+  "doi": "10.5281/zenodo.25278334",
+  "file": "troisi-digitalizzazionenellapa-2026-10-29-408.pdf",
+  "id": 25278334,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "Corsi online: li ha seguiti il 19,4% degli italiani, più della media europea"
+ },
+ "https://www.digitalizzazionenellapa.it/2026/11/05/fattura-elettronica-imprese-italia-europa/": {
+  "data": "2026-11-05",
+  "doi": "10.5281/zenodo.25278668",
+  "file": "troisi-digitalizzazionenellapa-2026-11-05-412.pdf",
+  "id": 25278668,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "Fattura elettronica: la invia il 97,5% delle imprese italiane, contro il 38,7% della media UE"
+ },
+ "https://www.digitalizzazionenellapa.it/2026/11/12/offerte-lavoro-sito-web-imprese-italia-europa/": {
+  "data": "2026-11-12",
+  "doi": "10.5281/zenodo.25278778",
+  "file": "troisi-digitalizzazionenellapa-2026-11-12-414.pdf",
+  "id": 25278778,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "Offerte di lavoro sul sito aziendale: le pubblica il 15,5% delle imprese italiane, meno della metà della media UE"
+ },
+ "https://www.digitalizzazionenellapa.it/2026/11/19/connessione-gigabit-imprese-italia-europa/": {
+  "data": "2026-11-19",
+  "doi": "10.5281/zenodo.25278922",
+  "file": "troisi-digitalizzazionenellapa-2026-11-19-418.pdf",
+  "id": 25278922,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "Internet in azienda: il 19,6% delle imprese italiane ha una connessione ad almeno 1 Gb/s, sopra la media UE"
+ },
+ "https://www.digitalizzazionenellapa.it/2026/11/26/notizie-online-lettura-italia-europa/": {
+  "data": "2026-11-26",
+  "doi": "10.5281/zenodo.25279040",
+  "file": "troisi-digitalizzazionenellapa-2026-11-26-422.pdf",
+  "id": 25279040,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "Notizie online: le legge il 54,4% degli italiani, il valore più basso dell’Unione europea"
+ },
+ "https://www.digitalizzazionenellapa.it/2026/12/07/casa-connessa-energia-smart-italia-europa/": {
+  "data": "2026-12-07",
+  "doi": "10.5281/zenodo.25279175",
+  "file": "troisi-digitalizzazionenellapa-2026-12-07-426.pdf",
+  "id": 25279175,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "Casa connessa: termostati e contatori smart li usa il 6,4% degli italiani, meno della metà della media UE"
+ },
+ "https://www.digitalizzazionenellapa.it/2026/12/10/social-network-uso-italia-europa/": {
+  "data": "2026-12-10",
+  "doi": "10.5281/zenodo.25279214",
+  "file": "troisi-digitalizzazionenellapa-2026-12-10-428.pdf",
+  "id": 25279214,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "Social network: li usa il 56,4% degli italiani, il valore più basso dell’Unione europea"
+ },
  "https://www.governancefinanziaria.it/cloud-computing-imprese-italiane-2025/": {
   "data": "2026-03-25",
   "doi": "10.5281/zenodo.23419040",
@@ -1701,6 +2043,15 @@
   "stato": "pubblicato",
   "titolo": "Emissioni: le imprese italiane producono 171 grammi di gas serra per euro, meno della media UE"
  },
+ "https://www.governancefinanziaria.it/energia-rinnovabile-italia-europa-2025/": {
+  "data": "2026-11-04",
+  "doi": "10.5281/zenodo.25278651",
+  "file": "troisi-governancefinanziaria-2026-11-04-161.pdf",
+  "id": 25278651,
+  "portale": "Governance Finanziaria",
+  "stato": "bozza",
+  "titolo": "Energia rinnovabile: in Italia copre il 20,5% dei consumi, contro il 26,2% della media UE"
+ },
  "https://www.governancefinanziaria.it/fallimenti-imprese-italia-europa-2025/": {
   "data": "2026-06-03",
   "doi": "10.5281/zenodo.23419532",
@@ -1718,6 +2069,15 @@
   "portale": "Governance Finanziaria",
   "stato": "pubblicato",
   "titolo": "Imposte ambientali: in Italia valgono il 2,75% del PIL"
+ },
+ "https://www.governancefinanziaria.it/intelligenza-artificiale-imprese-italia-europa-2025/": {
+  "data": "2026-12-02",
+  "doi": "10.5281/zenodo.25279160",
+  "file": "troisi-governancefinanziaria-2026-12-02-168.pdf",
+  "id": 25279160,
+  "portale": "Governance Finanziaria",
+  "stato": "bozza",
+  "titolo": "Intelligenza artificiale: la usa il 16,4% delle imprese italiane, il doppio del 2024. Media UE al 20,0%"
  },
  "https://www.governancefinanziaria.it/intensita-digitale-pmi-italia-2025/": {
   "data": "2026-04-08",
@@ -1755,6 +2115,15 @@
   "stato": "pubblicato",
   "titolo": "Nuove imprese: in Italia nascono 7,8 imprese ogni 100 attive, tra i valori più bassi d’Europa"
  },
+ "https://www.governancefinanziaria.it/produttivita-risorse-italia-europa-2024/": {
+  "data": "2026-12-16",
+  "doi": "10.5281/zenodo.25279306",
+  "file": "troisi-governancefinanziaria-2026-12-16-171.pdf",
+  "id": 25279306,
+  "portale": "Governance Finanziaria",
+  "stato": "bozza",
+  "titolo": "Produttività delle risorse: l’Italia ricava 4,63 SPA di PIL per chilo di materiali, terza nell’UE (media 3,01)"
+ },
  "https://www.governancefinanziaria.it/ricerca-sviluppo-imprese-italia-2024/": {
   "data": "2026-05-20",
   "doi": "10.5281/zenodo.23419462",
@@ -1781,6 +2150,15 @@
   "portale": "Governance Finanziaria",
   "stato": "pubblicato",
   "titolo": "Specialisti ICT: in Italia sono il 3,8% degli occupati, contro il 5,0% della media UE"
+ },
+ "https://www.governancefinanziaria.it/tasso-investimento-imprese-italia-europa-2026/": {
+  "data": "2026-11-18",
+  "doi": "10.5281/zenodo.25278903",
+  "file": "troisi-governancefinanziaria-2026-11-18-165.pdf",
+  "id": 25278903,
+  "portale": "Governance Finanziaria",
+  "stato": "bozza",
+  "titolo": "Investimenti delle imprese: in Italia il 26,4% del valore aggiunto, il livello più alto dal 1999"
  },
  "https://www.governancefinanziaria.it/vendite-online-imprese-italiane-2025/": {
   "data": "2026-06-17",
@@ -2069,6 +2447,60 @@
   "portale": "Mappatura delle Competenze",
   "stato": "pubblicato",
   "titolo": "Corsi online: li ha seguiti il 19,4% degli italiani, più della media UE"
+ },
+ "https://www.mappaturadellecompetenze.it/2026/11/01/imprese-specialisti-ict-italia-europa-2024/": {
+  "data": "2026-11-01",
+  "doi": "10.5281/zenodo.25278527",
+  "file": "troisi-mappaturadellecompetenze-2026-11-01-150.pdf",
+  "id": 25278527,
+  "portale": "Mappatura delle Competenze",
+  "stato": "bozza",
+  "titolo": "Specialisti ICT: li impiega il 12,4% delle imprese italiane, ultime nella UE"
+ },
+ "https://www.mappaturadellecompetenze.it/2026/11/08/divario-genere-occupazione-italia-europa-2025/": {
+  "data": "2026-11-08",
+  "doi": "10.5281/zenodo.25278730",
+  "file": "troisi-mappaturadellecompetenze-2026-11-08-154.pdf",
+  "id": 25278730,
+  "portale": "Mappatura delle Competenze",
+  "stato": "bozza",
+  "titolo": "Divario di genere nell’occupazione: in Italia è di 19,1 punti, il più ampio della UE"
+ },
+ "https://www.mappaturadellecompetenze.it/2026/11/15/lavoro-da-casa-italia-europa-2025/": {
+  "data": "2026-11-15",
+  "doi": "10.5281/zenodo.25278844",
+  "file": "troisi-mappaturadellecompetenze-2026-11-15-158.pdf",
+  "id": 25278844,
+  "portale": "Mappatura delle Competenze",
+  "stato": "bozza",
+  "titolo": "Lavoro da casa: lo fa l’8,2% degli occupati italiani, contro il 23,3% della UE"
+ },
+ "https://www.mappaturadellecompetenze.it/2026/11/22/part-time-involontario-italia-europa-2025/": {
+  "data": "2026-11-22",
+  "doi": "10.5281/zenodo.25278976",
+  "file": "troisi-mappaturadellecompetenze-2026-11-22-161.pdf",
+  "id": 25278976,
+  "portale": "Mappatura delle Competenze",
+  "stato": "bozza",
+  "titolo": "Part-time involontario: riguarda il 51,0% dei lavoratori part-time italiani, contro il 17,8% della UE"
+ },
+ "https://www.mappaturadellecompetenze.it/2026/11/29/occupazione-55-64-anni-italia-europa-2025/": {
+  "data": "2026-11-29",
+  "doi": "10.5281/zenodo.25279089",
+  "file": "troisi-mappaturadellecompetenze-2026-11-29-165.pdf",
+  "id": 25279089,
+  "portale": "Mappatura delle Competenze",
+  "stato": "bozza",
+  "titolo": "Lavoratori maturi: è occupato il 61,2% degli italiani tra 55 e 64 anni, contro il 66,4% della UE"
+ },
+ "https://www.mappaturadellecompetenze.it/2026/12/13/scienziati-ingegneri-italia-europa-2025/": {
+  "data": "2026-12-13",
+  "doi": "10.5281/zenodo.25279251",
+  "file": "troisi-mappaturadellecompetenze-2026-12-13-169.pdf",
+  "id": 25279251,
+  "portale": "Mappatura delle Competenze",
+  "stato": "bozza",
+  "titolo": "Scienziati e ingegneri: sono il 4,9% della popolazione attiva italiana, contro il 9,6% della UE"
  },
  "https://www.troisiinsight.it/2026/03/16/pil-pro-capite-regioni-italiane-divario-nord-sud-2024/": {
   "data": "2026-03-16",
@@ -2366,5 +2798,59 @@
   "portale": "TroisiInsight",
   "stato": "pubblicato",
   "titolo": "Debito pubblico, l’Italia sale al 136,7% del PIL. Il deficit scende al 3,1%, come la media UE"
+ },
+ "https://www.troisiinsight.it/2026/11/02/pil-terzo-trimestre-2026-italia-europa/": {
+  "data": "2026-11-02",
+  "doi": "10.5281/zenodo.25278557",
+  "file": "troisi-troisiinsight-2026-11-02-88.pdf",
+  "id": 25278557,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "PIL, l’Italia si ferma nel terzo trimestre: crescita zero, l’Europa a +0,5%"
+ },
+ "https://www.troisiinsight.it/2026/11/09/prezzi-produzione-industria-settembre-2026-italia-europa/": {
+  "data": "2026-11-09",
+  "doi": "10.5281/zenodo.25278743",
+  "file": "troisi-troisiinsight-2026-11-09-92.pdf",
+  "id": 25278743,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "Prezzi alla produzione, l’industria italiana sale del 13,8% in un anno: l’energia a +45,9%"
+ },
+ "https://www.troisiinsight.it/2026/11/16/commercio-dettaglio-settembre-2026-italia-europa/": {
+  "data": "2026-11-16",
+  "doi": "10.5281/zenodo.25278858",
+  "file": "troisi-troisiinsight-2026-11-16-96.pdf",
+  "id": 25278858,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "Commercio al dettaglio, l’Italia vende il 2,4% in meno del 2021. L’Europa il 4,7% in più"
+ },
+ "https://www.troisiinsight.it/2026/11/23/produzione-industriale-settembre-2026-italia-europa/": {
+  "data": "2026-11-23",
+  "doi": "10.5281/zenodo.25278991",
+  "file": "troisi-troisiinsight-2026-11-23-99.pdf",
+  "id": 25278991,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "Produzione industriale, a settembre l’Italia recupera l’1,2%. Ma su un anno resta ferma: −0,1%, UE −0,8%"
+ },
+ "https://www.troisiinsight.it/2026/11/30/prezzo-elettricita-famiglie-primo-semestre-2026-italia-europa/": {
+  "data": "2026-11-30",
+  "doi": "10.5281/zenodo.25279105",
+  "file": "troisi-troisiinsight-2026-11-30-103.pdf",
+  "id": 25279105,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "Bollette elettriche, l’Italia paga 31,42 centesimi al kWh: quinto prezzo più alto dell’UE. Media europea a 28,32"
+ },
+ "https://www.troisiinsight.it/2026/12/14/disoccupazione-ottobre-2026-italia-europa/": {
+  "data": "2026-12-14",
+  "doi": "10.5281/zenodo.25279265",
+  "file": "troisi-troisiinsight-2026-12-14-107.pdf",
+  "id": 25279265,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "Disoccupazione, l’Italia sale al 6,5% e supera la media UE: 207 mila disoccupati in più in un anno"
  }
 }
