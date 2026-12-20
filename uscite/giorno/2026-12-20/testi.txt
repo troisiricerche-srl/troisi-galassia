@@ -1,5 +1,5 @@
 IL DATO DI OGGI · Domenica 20 dicembre 2026 · 51,1% degli italiani tra 16 e 74 anni ha competenze digitali almeno di base nel 2026 · Mappatura delle Competenze
-Articolo: https://www.mappaturadellecompetenze.it/competenze-digitali-base-italia-europa-2026/ (programmato per il 20/12 alle 00:01)
+Articolo: https://www.mappaturadellecompetenze.it/competenze-digitali-italia-europa-2026/ (pubblicato in recupero il 20/12 alle 18:05, id 173)
 Verifica Eurostat (isoc_sk_dskl_i21, indic_is I_DSK2_BAB, unit PC_IND, ind_type IND_TOTAL, 2026, aggiornato 17/12/2026): Italia 51,12%, UE-27 (EU27_2020) 62,26%. Italia 25ª su 27 (Danimarca 85,5% prima, Romania 33,36% ultima). 2025: Italia 54,27% (19ª), UE 60,40%. Competenze superiori a quelle di base (I_DSK2_AB) 2026: Italia 30,10%, UE 32,70%. Nessun flag sui valori 2026. CONFERMATO.
 
 ===== a) LINKEDIN / FACEBOOK =====
@@ -8,7 +8,7 @@ Nel 2026 il 51,1% degli italiani tra 16 e 74 anni ha competenze digitali almeno 
 La distanza più ampia è tra chi ha al massimo la licenza media: 25,5% in Italia, 38,6% nella UE. Tra i laureati è di 3,6 punti (80,6% contro 84,2%).
 
 L'analisi completa di Mappatura delle Competenze, su dati Eurostat 2026:
-https://www.mappaturadellecompetenze.it/competenze-digitali-base-italia-europa-2026/
+https://www.mappaturadellecompetenze.it/competenze-digitali-italia-europa-2026/
 
 Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
 
@@ -26,7 +26,7 @@ Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto�
 ===== c) WHATSAPP =====
 📊 Il dato di oggi · 51,1%
 Nel 2026 il 51,1% degli italiani tra 16 e 74 anni ha competenze digitali almeno di base (UE 62,3%; Italia 25ª su 27, era 19ª nel 2025).
-👉 https://www.mappaturadellecompetenze.it/competenze-digitali-base-italia-europa-2026/
+👉 https://www.mappaturadellecompetenze.it/competenze-digitali-italia-europa-2026/
 
 ===== d) COMMENTI =====
 Facebook e LinkedIn
@@ -36,7 +36,7 @@ https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
 https://www.instagram.com/troisiricerche/
 
 Instagram
-📎 L'analisi completa: mappaturadellecompetenze.it/competenze-digitali-base-italia-europa-2026/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+📎 L'analisi completa: mappaturadellecompetenze.it/competenze-digitali-italia-europa-2026/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
 
 ===== PUNTO DEBOLE =====
 L'Italia perde 3,2 punti in un anno mentre la media UE cresce di 1,9: un calo così, in tutte le fasce d'età, è insolito per un'indagine campionaria e segue il forte aumento del 2025 (+8,5 punti). Eurostat non segnala rotture di serie né dati provvisori per il 2026, ma il dato andrà confermato dalla prossima edizione; nell'articolo lo diciamo e non indichiamo cause. Il 25° posto nasce da differenze piccole con Grecia (52,5%) e Cipro (56,1%). L'indicatore misura attività dichiarate negli ultimi tre mesi, non competenze verificate con una prova.
