@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Martedì 22 dicembre 2026 · 8,2% dei giovani 18-24 anni usciti presto da studi e formazione in Italia nel 2025 · CustomerPA
+Articolo: https://www.customerpa.it/2026/12/22/abbandono-scolastico-italia-europa-2025/ (DA PUBBLICARE: preparato nel cloud il 21/12 sera, senza accesso a WordPress; link da confermare dopo la programmazione)
+Verifica Eurostat (edat_lfse_14, wstatus=POP, sex=T, 18-24, aggiornato 30/10/2026; letto via API con WebFetch, non con fetch() nel browser): Italia 2025 8,2%; UE-27 (EU27_2020) 9,1%. Serie Italia 2008-2025: da 19,6% (2008) a 8,2% (2025), valore più basso della serie dal 2008; 2015 Italia 14,7% vs UE 11,0%; 2024 9,8% vs 9,6%: 2025 primo anno sotto la media UE nel periodo 2015-2025. Ragazzi 10,1% (UE 10,6%), ragazze 6,2% (UE 7,5%). 15ª su 27 dal valore più basso. Romania 15,5%, Grecia 3,0%. Regioni (edat_lfse_16, aggiornato 10/12/2026): Sicilia 13,7%, Sardegna 13,6%. Nessuna nota sul valore italiano 2025 (rotture di serie 2014, 2018, 2021). CONFERMATO (da ricontrollare in 1 minuto nel browser prima della pubblicazione).
+
+===== a) LINKEDIN / FACEBOOK =====
+Nel 2025 l'8,2% dei giovani italiani tra 18 e 24 anni ha lasciato studi e formazione con al massimo la licenza media. La media UE è del 9,1%. Nel 2015 l'Italia era al 14,7%, quasi quattro punti sopra l'Europa: oggi, per la prima volta in questi dieci anni, è sotto.
+
+Un secondo dato: fra le regioni lo scarto resta ampio, dal 13,7% della Sicilia al 5,3% dell'Abruzzo.
+
+L'analisi completa di CustomerPA™, su dati Eurostat 2025:
+https://www.customerpa.it/2026/12/22/abbandono-scolastico-italia-europa-2025/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #Scuola #AbbandonoScolastico #Eurostat
+
+===== b) INSTAGRAM =====
+Nel 2025 l'8,2% dei giovani italiani tra 18 e 24 anni ha lasciato presto studi e formazione. La media UE è del 9,1%: nel 2015 l'Italia era al 14,7%. Fra le regioni si va dal 13,7% della Sicilia al 5,3% dell'Abruzzo.
+
+Fonte: Eurostat (edat_lfse_14), 2025 · analisi completa su customerpa.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #Scuola #AbbandonoScolastico #Europa #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 8,2%
+Nel 2025 l'8,2% dei giovani italiani di 18-24 anni ha lasciato presto studi e formazione: la media UE è 9,1%, nel 2015 eravamo al 14,7%.
+👉 https://www.customerpa.it/2026/12/22/abbandono-scolastico-italia-europa-2025/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: customerpa.it/2026/12/22/abbandono-scolastico-italia-europa-2025/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+L'indicatore misura un esito, non la qualità del servizio scolastico, e non spiega le cause del calo: nessun nesso va affermato. «Prima volta sotto la media UE» è verificato solo sul periodo 2015-2025. Le stime regionali hanno campioni piccoli (Umbria e Trento a bassa affidabilità, Valle d'Aosta e Molise non pubblicati): nei social si cita perciò l'Abruzzo (5,3%), il valore più basso fra quelli affidabili. Rotture di serie per l'Italia nel 2018 e nel 2021. Tema nuovo per CustomerPA (asili nido trattati il 17/11, indicatore diverso).
