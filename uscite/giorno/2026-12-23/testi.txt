@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Mercoledì 23 dicembre 2026 · 12,9% delle persone in Italia con livello alto di soddisfazione per la vita nel 2025 (UE 21,7%) · Benessere Organizzativo
+Articolo: https://www.benessereorganizzativo.it/soddisfazione-vita-italia-europa-2025/ (id 145, programmato per il 23/12/2026 alle 00:01)
+Verifica Eurostat (ilc_pw05, sex=T, age=Y_GE16, isced11=TOTAL, aggiornato 16/12/2026; letto con fetch() nel browser): Italia 2025 livello alto 12,9%, medio 74,8%, basso 12,3%; UE-27 21,7% / 62,6% / 15,8%. Italia 27ª su 27 per livello alto (sopra: Lettonia 13,3%, Bulgaria 14,3%); livello medio il più alto della UE. Voto medio (ilc_pw01) Italia 7,1, UE 7,2. Italia 2024: 17,4%. CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quanti italiani si dicono davvero soddisfatti della propria vita? Nel 2025 il 12,9% delle persone in Italia esprime un livello alto di soddisfazione, contro il 21,7% della media UE: è il valore più basso tra i 27 Paesi. In Danimarca la quota è del 38,4%.
+
+Un secondo dato: il voto medio italiano è 7,1 su 10, quasi uguale al 7,2 europeo, perché il 74,8% degli italiani si colloca nella fascia intermedia, la quota più alta della UE.
+
+L'analisi completa di Benessere Organizzativo, su dati Eurostat 2025:
+https://www.benessereorganizzativo.it/soddisfazione-vita-italia-europa-2025/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #BenessereOrganizzativo #Benessere #Eurostat
+
+===== b) INSTAGRAM =====
+Nel 2025 solo il 12,9% delle persone in Italia esprime un livello alto di soddisfazione per la propria vita: nella media UE è il 21,7%, in Danimarca il 38,4%. L'Italia è ultima tra i 27 Paesi, ma il voto medio (7,1 su 10) è quasi uguale a quello europeo (7,2).
+
+Fonte: Eurostat (ilc_pw05), 2025 · analisi completa su benessereorganizzativo.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #Benessere #BenessereOrganizzativo #Europa #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 12,9%
+Nel 2025 solo il 12,9% delle persone in Italia ha un livello alto di soddisfazione per la vita: nella UE il 21,7%, l'Italia è ultima tra i 27 Paesi.
+👉 https://www.benessereorganizzativo.it/soddisfazione-vita-italia-europa-2025/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: benessereorganizzativo.it/soddisfazione-vita-italia-europa-2025/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+Le soglie di voto dei tre livelli (alto, medio, basso) non sono state trovate nei metadati Eurostat consultati: nei testi non si dice «9 o 10» ma «livello alto» secondo la classificazione Eurostat. Il calo italiano dal 17,4% (2024) al 12,9% è di un solo anno, senza spiegazione nei dati: non va commentato come tendenza. Dati 2025 a bassa affidabilità per Francia, Ungheria, Polonia e Portogallo (non cambiano l'ultimo posto dell'Italia). La soddisfazione per la vita non è una misura del lavoro: il legame con il benessere organizzativo è di contesto.
