@@ -5,6 +5,7 @@
 //   await OSM.pubblica(src, portale, dominio, etichetta, {aggiorna:true}) crea (o, con aggiorna, rifà) la pagina dell'articolo (figlia di «Dati e analisi»)
 //   await OSM.aggiornaIndice()                          rifà le schede della pagina «Dati e analisi»
 //   await OSM.elenco()                                 articoli già ripresi (slug, fonte)
+//   await OSM.aggiornaHome({prova:true})               riquadro «Ultime Notizie» della home (pagina 7): solo le schede tra i marcatori OSM-HOME-NOTIZIE
 // src = oggetto della REST del portale: {date,title:{rendered},excerpt:{rendered},content:{rendered},link}
 // Le pagine usano il modello «osm-blank.php» (HTML completo del sito), come la rubrica «Sorveglianza digitale».
 (() => {
@@ -240,6 +241,55 @@ bar.querySelector('.tg-sb-print').addEventListener('click',function(){window.pri
     });
     const r = await fetch(`/?rest_route=/wp/v2/pages/${OSM.pid}`, { method: 'POST', headers: h, body: JSON.stringify({ content: html }) }).then(r => r.json());
     return { aggiornato: !!r.id, schede: items.length };
+  };
+  // ---- Home (pagina 7): riquadro «Ultime Notizie» tra i marcatori OSM-HOME-NOTIZIE ----
+  // Rifà SOLO le schede della griglia (div.news-grid) con le ultime N analisi di «Dati e analisi».
+  // Non tocca il resto della home né il riquadro «Rassegna stampa» che sta tra gli stessi marcatori.
+  // await OSM.aggiornaHome({prova:true}) mostra cosa cambierebbe senza salvare.
+  const HOME_ID = 7;
+  const HI = {
+    pin: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>',
+    globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+    briefcase: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5a1.5 1.5 0 0 1 1.5-1.5h4A1.5 1.5 0 0 1 15.5 5v2"/><path d="M3 12.5h18"/>',
+    laptop: '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20"/>',
+    landmark: '<path d="M3 21h18M4.5 18h15"/><path d="M6.5 18v-7M10.2 18v-7M13.8 18v-7M17.5 18v-7"/><path d="M3 9 12 4l9 5Z"/>',
+    users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18 14.3c2.1.7 3.5 2.8 3.5 5.7"/>',
+    cpu: '<rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/>',
+    cap: '<path d="M2 9.5 12 5l10 4.5-10 4.5Z"/><path d="M6 11.3V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.7"/><path d="M22 9.5v5"/>',
+    flask: '<path d="M9 3h6M10 3v6.5L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9.5V3"/><path d="M7 15h10"/>',
+    user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/>',
+    network: '<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M10.8 7.2 6.2 16.8M13.2 7.2l4.6 9.6M7.5 19h9"/>',
+    chart: '<path d="M4 20h16"/><path d="M7 16v-4M12 16V6M17 16V9"/>'
+  };
+  const HI_ET = { 'Territorio e Mezzogiorno': 'pin', 'Imprese ed export': 'globe', 'Imprese e industria': 'briefcase', 'Digitale e imprese': 'laptop', 'Digitale e PA': 'landmark', 'Cittadini e digitale': 'users', 'Intelligenza artificiale': 'cpu', 'Lavoro e competenze': 'cap', 'Innovazione e ricerca': 'flask', 'Giovani e digitale': 'user', 'Reti e infrastrutture': 'network' };
+  const hsvg = et => `<svg class="osm-i" width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${HI[HI_ET[et] || 'chart']}</svg>`;
+  OSM.aggiornaHome = async function (opz) {
+    opz = opz || {};
+    const N = opz.n || 6;
+    if (!OSM.P) await OSM.init();
+    const items = (await OSM.elenco()).slice(0, N);
+    const h = await H();
+    const raw = (await fetch(`/?rest_route=/wp/v2/pages/${HOME_ID}&context=edit&_fields=content`, { headers: h }).then(r => r.json())).content.raw;
+    const A = raw.indexOf('<!-- OSM-HOME-NOTIZIE:INIZIO -->'), Z = raw.indexOf('<!-- OSM-HOME-NOTIZIE:FINE -->');
+    if (A < 0 || Z < 0 || Z < A) throw new Error('Home: marcatori OSM-HOME-NOTIZIE non trovati');
+    const G = '<div class="news-grid">';
+    const g = raw.indexOf(G, A);
+    const t = raw.indexOf('<div style="text-align:right;margin-top:18px">', g);
+    const e = raw.lastIndexOf('</div>', t);
+    if (g < 0 || t < 0 || e < g || t > Z) throw new Error('Home: struttura del riquadro «Ultime Notizie» cambiata, non tocco nulla');
+    const vecchie = raw.slice(g + G.length, e);
+    const prima = (vecchie.match(/class="data">([^<]+)/g) || []).map(x => x.replace('class="data">', ''));
+    const cards = items.map(i => {
+      const sint = i.sintesi.length > 170 ? i.sintesi.slice(0, 167).replace(/\s\S*$/, '') + '…' : i.sintesi;
+      return `\n      <a href="${esc(i.link.replace('https://www.osservatoriomezzogiorno.net', ''))}" class="news-card">\n        <div class="news-thumb" style="flex-direction:column;gap:6px">${hsvg(i.etichetta)}<span style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.85)">${esc(i.portale)}</span></div>\n        <div class="news-body">\n          <div class="news-cat">${esc(i.etichetta)}</div>\n          <h4>${esc(i.title)}</h4>\n          <p style="font-size:13.5px;line-height:1.55;color:#33475b;margin:0 0 10px">${esc(sint)}</p>\n          <div class="data">${data(i.data)}</div>\n        </div>\n      </a>`;
+    }).join('') + '\n    ';
+    const nuovo = raw.slice(0, g + G.length) + cards + raw.slice(e);
+    if (nuovo.slice(0, g) !== raw.slice(0, g) || nuovo.slice(nuovo.length - (raw.length - e)) !== raw.slice(e)) throw new Error('Home: controllo di sicurezza fallito, non salvo');
+    const dopo = items.map(i => data(i.data));
+    if (opz.prova) return { prova: true, prima, dopo, titoli: items.map(i => i.title) };
+    const r = await fetch(`/?rest_route=/wp/v2/pages/${HOME_ID}`, { method: 'POST', headers: h, body: JSON.stringify({ content: nuovo }) }).then(r => r.json());
+    if (!r.id) throw new Error('Home non aggiornata: ' + (r.message || JSON.stringify(r)));
+    return { aggiornata: true, prima, dopo };
   };
   window.OSM = OSM;
   return 'OSM pronto';
