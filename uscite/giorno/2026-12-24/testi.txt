@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Giovedì 24 dicembre 2026 · 31,2% delle persone in Italia (16-74 anni) ha usato strumenti di IA generativa negli ultimi tre mesi nel 2026 (UE 47,9%) · DigitalizzazionePA
+Articolo: https://www.digitalizzazionenellapa.it/2026/12/24/ia-generativa-cittadini-italia-europa-2026/ (id 435, programmato per il 24/12/2026 alle 00:01)
+Verifica Eurostat (isoc_ai_iaiu, indic_is=I_IUAI, unit=PC_IND, ind_type=IND_TOTAL, aggiornato 17/12/2026; letto con fetch() nel browser): Italia 2026 31,19% → 31,2%; UE-27 47,85% → 47,9%; Italia 27ª su 27 (Polonia 39,8%, Romania 40,1%); 2025 Italia 19,9%, UE 32,7%. Danimarca 67,7%. Scopi privati Italia 23,6% (UE 41,0%, ultima); lavoro 12,3% (UE 22,6%). CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quanti italiani usano l'intelligenza artificiale generativa? Nel 2026 il 31,2% delle persone tra 16 e 74 anni in Italia ha usato almeno uno strumento di IA generativa negli ultimi tre mesi, contro il 47,9% della media UE: è il valore più basso tra i 27 Paesi. In Danimarca la quota è del 67,7%.
+
+Un secondo dato: in un anno l'Italia è salita dal 19,9% al 31,2%, ma la media europea è cresciuta di più e la distanza è passata da 12,8 a 16,7 punti.
+
+L'analisi completa di DigitalizzazionePA, su dati Eurostat 2026:
+https://www.digitalizzazionenellapa.it/2026/12/24/ia-generativa-cittadini-italia-europa-2026/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #IntelligenzaArtificiale #IAGenerativa #Eurostat
+
+===== b) INSTAGRAM =====
+Nel 2026 il 31,2% delle persone in Italia ha usato strumenti di IA generativa negli ultimi tre mesi: nella media UE è il 47,9%, in Danimarca il 67,7%. L'Italia è ultima tra i 27 Paesi, e in un anno la distanza dalla media europea è cresciuta da 12,8 a 16,7 punti.
+
+Fonte: Eurostat (isoc_ai_iaiu), 2026 · analisi completa su digitalizzazionenellapa.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #IntelligenzaArtificiale #IAGenerativa #Europa #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 31,2%
+Nel 2026 il 31,2% delle persone in Italia ha usato l'IA generativa negli ultimi tre mesi: nella UE il 47,9%, l'Italia è ultima tra i 27 Paesi.
+👉 https://www.digitalizzazionenellapa.it/2026/12/24/ia-generativa-cittadini-italia-europa-2026/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: digitalizzazionenellapa.it/2026/12/24/ia-generativa-cittadini-italia-europa-2026/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+L'indicatore conta chi ha usato almeno una volta uno strumento di IA generativa negli ultimi tre mesi: non misura frequenza né intensità d'uso. La serie Eurostat ha solo due anni (2025-2026): non è una tendenza di lungo periodo. Settimana scorsa DigitalizzazionePA ha trattato l'IA nelle imprese (indicatore diverso, isoc_e_aits): stesso tema per due giovedì di fila.
