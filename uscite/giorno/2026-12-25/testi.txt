@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Venerdì 25 dicembre 2026 · 6,1 su 10: la fiducia media degli italiani (16 anni e più) nelle altre persone nel 2025 (UE 5,8) · Dibattito Pubblico
+Articolo: https://www.dibattito-pubblico.it/2026/12/25/fiducia-negli-altri-italia-europa-2025/ (id 98, programmato per il 25/12/2026 alle 00:01)
+Verifica Eurostat (ilc_pw03, statinfo=AVG, unit=RTG, sex=T, isced11=TOTAL, age=Y_GE16, aggiornato 16/12/2026; letto con fetch() nel browser): Italia 2025 6,1; UE-27 5,8; Italia 9ª su 27 a pari merito con Lettonia e Slovacchia (Romania 7,5, Finlandia 7,0, Germania 5,6, Cipro 3,5). 2024 Italia 6,2. Per reddito (ilc_pw04) Italia da 5,7 (1° quinto) a 6,4 (5° quinto). CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quanto ci fidiamo delle persone che non conosciamo? Nel 2025, su una scala da 0 a 10, gli italiani con almeno 16 anni danno in media 6,1 alla fiducia nelle altre persone, contro 5,8 della media UE: l'Italia è nona tra i 27 Paesi, alla pari con Lettonia e Slovacchia. In testa c'è la Romania con 7,5.
+
+Un secondo dato: la fiducia cresce con il reddito. In Italia passa da 5,7 nel quinto di reddito più basso a 6,4 in quello più alto.
+
+L'analisi completa di Dibattito Pubblico, su dati Eurostat 2025:
+https://www.dibattito-pubblico.it/2026/12/25/fiducia-negli-altri-italia-europa-2025/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #DibattitoPubblico #CapitaleSociale #Eurostat
+
+===== b) INSTAGRAM =====
+Nel 2025 gli italiani danno in media 6,1 su 10 alla fiducia nelle altre persone: nella media UE il voto è 5,8. L'Italia è nona tra i 27 Paesi, e la fiducia cresce con il reddito: da 5,7 nel quinto più basso a 6,4 in quello più alto.
+
+Fonte: Eurostat (ilc_pw03), 2025 · analisi completa su dibattito-pubblico.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #fiducia #DibattitoPubblico #Europa #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 6,1/10
+Nel 2025 gli italiani danno in media 6,1 su 10 alla fiducia nelle altre persone, contro 5,8 nella media UE: Italia nona tra i 27 Paesi.
+👉 https://www.dibattito-pubblico.it/2026/12/25/fiducia-negli-altri-italia-europa-2025/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: dibattito-pubblico.it/2026/12/25/fiducia-negli-altri-italia-europa-2025/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+È lo stesso indicatore già trattato da Dibattito Pubblico il 29/05 (dato 2024, 6,2): l'articolo lo dice esplicitamente come aggiornamento annuale, ma il numero cambia di un solo decimo. La fiducia negli altri non è fiducia nelle istituzioni né nel processo partecipativo. Per Polonia, Portogallo, Ungheria e Francia Eurostat segnala bassa affidabilità. Esce il giorno di Natale: probabile pubblico ridotto.
