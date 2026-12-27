@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Lunedì 28 dicembre 2026 · +3,6%: la crescita annua delle retribuzioni orarie in Italia nel III trimestre 2026 (UE-27 +3,6%; inflazione 3,4%) · TroisiInsight
+Articolo: https://www.troisiinsight.it/2026/12/28/salari-orari-terzo-trimestre-2026-italia-europa/ (id 114, programmato per il 28/12/2026 alle 00:01)
+Verifica Eurostat (lc_lci_r2_q, unit=PCH_SM, nace_r2=B-S, lcstruct=D11, s_adj=CA, aggiornato 17/12/2026; letto con fetch() nel browser): Italia III trim. 2026 3,6 (dato non provvisorio); UE-27 3,6; area euro 3,4; Germania 3,7; Francia 2,3; Italia 17ª su 26 (Belgio n.d.) a pari merito con i Paesi Bassi. Inflazione IPCA media del trimestre (prc_hicp_minr, indice 2015=100): Italia 3,4. Salario orario reale III trim. 2021-III trim. 2026: Italia −7,2% (UE −2,9%). CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+I salari italiani tengono di nuovo il passo dei prezzi? Nel terzo trimestre del 2026 le retribuzioni lorde per ora lavorata in Italia sono cresciute del 3,6% in un anno, come la media UE, mentre l'inflazione si è fermata al 3,4%. Un trimestre prima i salari crescevano del 2,3% e i prezzi del 3,0%.
+
+Un secondo dato: in cinque anni il salario orario reale italiano ha perso il 7,2%, il calo più ampio tra i Paesi dell'Unione con dati disponibili (UE −2,9%).
+
+L'analisi completa di TroisiInsight, su dati Eurostat 2026:
+https://www.troisiinsight.it/2026/12/28/salari-orari-terzo-trimestre-2026-italia-europa/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #TroisiInsight #Salari #Eurostat
+
+===== b) INSTAGRAM =====
+Nel terzo trimestre del 2026 le retribuzioni orarie in Italia crescono del 3,6% in un anno, come la media UE, e superano di poco l'inflazione (3,4%). Ma in cinque anni il salario orario reale ha perso il 7,2%: il calo più ampio dell'Unione.
+
+Fonte: Eurostat (lc_lci_r2_q), III trimestre 2026 · analisi completa su troisiinsight.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #salari #lavoro #Europa #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · +3,6%
+Nel III trimestre 2026 le retribuzioni orarie in Italia crescono del 3,6% in un anno, come la media UE, poco sopra l'inflazione (3,4%).
+👉 https://www.troisiinsight.it/2026/12/28/salari-orari-terzo-trimestre-2026-italia-europa/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: troisiinsight.it/2026/12/28/salari-orari-terzo-trimestre-2026-italia-europa/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+Il margine sull'inflazione è di soli due decimi (3,6% contro 3,4%) e l'inflazione trimestrale è un nostro calcolo (variazione annua della media dei tre indici mensili IPCA), non un dato pubblicato come tale. L'indice misura il costo per ora lavorata, non lo stipendio mensile, e risente della composizione dell'occupazione. Dati del III trimestre provvisori per diversi Paesi (non per l'Italia); Belgio non disponibile. A ottobre e novembre l'inflazione è già salita al 5,6%: il recupero potrebbe non durare.
