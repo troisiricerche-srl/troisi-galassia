@@ -287,6 +287,15 @@
   "stato": "pubblicato",
   "titolo": "Servizi pubblici online: li usa il 31,4% dei giovani italiani, contro il 52,8% in UE"
  },
+ "https://www.benesseredigitalegiovani.it/giovani-social-network-2026/": {
+  "data": "2026-12-19",
+  "doi": "10.5281/zenodo.25714715",
+  "file": "troisi-benesseredigitalegiovani-2026-12-19-176.pdf",
+  "id": 25714715,
+  "portale": "Benessere Digitale Giovani",
+  "stato": "bozza",
+  "titolo": "Social network: li usa l’89,5% dei giovani italiani, contro il 91,5% in UE"
+ },
  "https://www.benesseredigitalegiovani.it/giovani-social-network-italia-ultima-europa/": {
   "data": "2026-04-11",
   "doi": "10.5281/zenodo.23419150",
@@ -1656,6 +1665,15 @@
   "stato": "pubblicato",
   "titolo": "Economia circolare: in Italia il 21,5% dei materiali viene dal riciclo, quasi il doppio della media UE"
  },
+ "https://www.dibattito-pubblico.it/2026/12/18/consultazioni-online-petizioni-italia-europa-2026/": {
+  "data": "2026-12-18",
+  "doi": "10.5281/zenodo.25714585",
+  "file": "troisi-dibattito-pubblico-2026-12-18-94.pdf",
+  "id": 25714585,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Consultazioni e petizioni online: nel 2026 vi ha preso parte il 10,3% degli italiani, contro l’11,9% della media UE"
+ },
  "https://www.digitalizzazionenellapa.it/2026/03/19/competenze-digitali-di-base-italia-2025/": {
   "data": "2026-03-19",
   "doi": "10.5281/zenodo.23418987",
@@ -2510,6 +2528,15 @@
   "portale": "Mappatura delle Competenze",
   "stato": "pubblicato",
   "titolo": "Scienziati e ingegneri: sono il 4,9% della popolazione attiva italiana, contro il 9,6% della UE"
+ },
+ "https://www.mappaturadellecompetenze.it/2026/12/20/competenze-digitali-italia-europa-2026/": {
+  "data": "2026-12-20",
+  "doi": "10.5281/zenodo.25714779",
+  "file": "troisi-mappaturadellecompetenze-2026-12-20-173.pdf",
+  "id": 25714779,
+  "portale": "Mappatura delle Competenze",
+  "stato": "bozza",
+  "titolo": "Competenze digitali: le ha almeno di base il 51,1% degli italiani, contro il 62,3% della UE"
  },
  "https://www.troisiinsight.it/2026/03/16/pil-pro-capite-regioni-italiane-divario-nord-sud-2024/": {
   "data": "2026-03-16",
