@@ -156,8 +156,21 @@ def bozze(n):
             for f in http('GET', f'{API}/records/{rid}/draft/files').get('entries', []):
                 http('DELETE', f"{API}/records/{rid}/draft/files/{f['key']}")
             http('POST', f'{API}/records/{rid}/draft/files', [{'key': nome}])
-            http('PUT', f'{API}/records/{rid}/draft/files/{nome}/content', (OUT / nome).read_bytes(), 'application/octet-stream')
-            http('POST', f'{API}/records/{rid}/draft/files/{nome}/commit')
+            try:
+                http('PUT', f'{API}/records/{rid}/draft/files/{nome}/content', (OUT / nome).read_bytes(), 'application/octet-stream')
+            except SystemExit as e:
+                # Zenodo lento: il primo invio è andato in timeout ed è ancora in corso dal suo lato
+                if 'already being uploaded' not in str(e):
+                    raise
+                print(f'::warning::{nome}: caricamento ancora in corso su Zenodo, attendo', flush=True)
+            for tent in range(6):
+                time.sleep(5 if tent == 0 else 20)
+                try:
+                    http('POST', f'{API}/records/{rid}/draft/files/{nome}/commit')
+                    break
+                except SystemExit as e:
+                    if tent == 5 or not re.search(r'ERRORE (400|404|409)', str(e)):
+                        raise
             return doi
 
         for a in nuovi:
