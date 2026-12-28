@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Martedì 29 dicembre 2026 · 5,9%: le persone che in Italia vivono in famiglie in ritardo con il pagamento delle bollette, 2025 (2024: 4,5%; UE-27 7,0%) · CustomerPA™
+Articolo: https://www.customerpa.it/2026/12/29/ritardi-pagamento-bollette-italia-europa-2025/ (id 125, programmato per il 29/12/2026 alle 00:01)
+Verifica Eurostat (ilc_mdes07, unit=PC, hhcomp=TOTAL, rskpovth=TOTAL, aggiornato 16/12/2026; letto con fetch() nel browser): Italia 2025 5,9 (nessun flag; 2024 4,5); UE-27 7,0 (2024 6,9); Spagna 9,2; Germania 4,6; Italia 11ª su 27 dal valore più alto (Lussemburgo rottura di serie, Lituania provvisorio). Sotto la soglia di povertà: Italia 12,0 (2024 9,6), UE 16,8. Non riesce a riscaldare la casa (ilc_mdes01): Italia 8,6, UE 8,8. CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quante famiglie italiane restano indietro con luce, gas e acqua? Nel 2025 il 5,9% delle persone in Italia vive in una famiglia che, per difficoltà economiche, non ha pagato in tempo le bollette. Un anno prima era il 4,5%. La media UE è il 7,0%: l'Italia resta sotto, ma la distanza si è ridotta da 2,8 punti nel 2023 a 1,1.
+
+Un secondo dato: tra le persone sotto la soglia di povertà la quota sale dal 9,6% al 12,0%.
+
+L'analisi completa di CustomerPA™, su dati Eurostat 2025:
+https://www.customerpa.it/2026/12/29/ritardi-pagamento-bollette-italia-europa-2025/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #CustomerPA #ServiziPubblici #Eurostat
+
+===== b) INSTAGRAM =====
+Nel 2025 il 5,9% delle persone in Italia vive in una famiglia rimasta indietro con le bollette per difficoltà economiche: un anno prima era il 4,5%. La media UE è il 7,0%. Tra chi è sotto la soglia di povertà la quota arriva al 12,0%.
+
+Fonte: Eurostat (ilc_mdes07), 2025 · analisi completa su customerpa.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #bollette #servizipubblici #Europa #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 5,9%
+Nel 2025 il 5,9% delle persone in Italia vive in famiglie in ritardo con le bollette: era il 4,5% nel 2024, la media UE è il 7,0%.
+👉 https://www.customerpa.it/2026/12/29/ritardi-pagamento-bollette-italia-europa-2025/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: customerpa.it/2026/12/29/ritardi-pagamento-bollette-italia-europa-2025/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+L'indicatore conta le persone che vivono in famiglie in ritardo (non le famiglie, né gli importi) ed è una stima campionaria EU-SILC: l'aumento di 1,4 punti in un anno va letto con prudenza e non è il più ampio della serie (2019-2020: +1,5). Il dato non distingue il tipo di utenza (luce, gas, acqua, riscaldamento) e non dice perché le famiglie restano indietro: nessun nesso con i prezzi dell'energia è dimostrato. «Luce, gas e acqua» nella domanda d'apertura è un esempio, non una scomposizione.
