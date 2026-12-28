@@ -737,6 +737,15 @@
   "stato": "pubblicato",
   "titolo": "Soddisfazione per il lavoro: gli italiani le danno 7,2 su 10, la media europea è 7,4"
  },
+ "https://www.benessereorganizzativo.it/soddisfazione-vita-italia-europa-2025/": {
+  "data": "2026-12-23",
+  "doi": "10.5281/zenodo.25720069",
+  "file": "troisi-benessereorganizzativo-2026-12-23-145.pdf",
+  "id": 25720069,
+  "portale": "Benessere Organizzativo",
+  "stato": "bozza",
+  "titolo": "Soddisfazione per la vita: in Italia è alta solo per il 12,9% delle persone, il valore più basso della UE (media 21,7%)"
+ },
  "https://www.benessereorganizzativo.it/stress-depressione-ansia-problemi-salute-lavoro/": {
   "data": "2026-04-01",
   "doi": "10.5281/zenodo.23419082",
@@ -1323,6 +1332,15 @@
   "stato": "pubblicato",
   "titolo": "Investimenti pubblici: nel 2025 l’Italia sale al 3,9% del PIL e raggiunge la media UE. Nel 2018 era al 2,2%"
  },
+ "https://www.customerpa.it/2026/12/22/rinuncia-visite-mediche-italia-europa-2025/": {
+  "data": "2026-12-22",
+  "doi": "10.5281/zenodo.25720061",
+  "file": "troisi-customerpa-2026-12-22-122.pdf",
+  "id": 25720061,
+  "portale": "CustomerPA™",
+  "stato": "bozza",
+  "titolo": "Visite mediche: nel 2025 vi rinuncia il 2,5% degli italiani, era l’1,9%. Per i costi l’1,6%, contro l’1,0% UE"
+ },
  "https://www.dibattito-pubblico.it/2026/03/20/cittadinanza-attiva-italia-europa/": {
   "data": "2026-03-20",
   "doi": "10.5281/zenodo.23418999",
@@ -1673,6 +1691,15 @@
   "portale": "Dibattito Pubblico",
   "stato": "bozza",
   "titolo": "Consultazioni e petizioni online: nel 2026 vi ha preso parte il 10,3% degli italiani, contro l’11,9% della media UE"
+ },
+ "https://www.dibattito-pubblico.it/2026/12/25/fiducia-negli-altri-italia-europa-2025/": {
+  "data": "2026-12-25",
+  "doi": "10.5281/zenodo.25720111",
+  "file": "troisi-dibattito-pubblico-2026-12-25-98.pdf",
+  "id": 25720111,
+  "portale": "Dibattito Pubblico",
+  "stato": "bozza",
+  "titolo": "Fiducia negli altri: nel 2025 gli italiani danno 6,1 su 10, sopra la media UE di 5,8"
  },
  "https://www.digitalizzazionenellapa.it/2026/03/19/competenze-digitali-di-base-italia-2025/": {
   "data": "2026-03-19",
@@ -2033,6 +2060,15 @@
   "portale": "DigitalizzazionePA",
   "stato": "bozza",
   "titolo": "Intelligenza artificiale in azienda: nel 2026 la usa il 29,5% delle imprese italiane, contro il 32,5% della media UE"
+ },
+ "https://www.digitalizzazionenellapa.it/2026/12/24/ia-generativa-cittadini-italia-europa-2026/": {
+  "data": "2026-12-24",
+  "doi": "10.5281/zenodo.25720101",
+  "file": "troisi-digitalizzazionenellapa-2026-12-24-435.pdf",
+  "id": 25720101,
+  "portale": "DigitalizzazionePA",
+  "stato": "bozza",
+  "titolo": "IA generativa: nel 2026 la usa il 31,2% degli italiani, il valore più basso dell’Unione europea"
  },
  "https://www.governancefinanziaria.it/cloud-computing-imprese-italiane-2025/": {
   "data": "2026-03-25",
@@ -2888,5 +2924,23 @@
   "portale": "TroisiInsight",
   "stato": "pubblicato",
   "titolo": "Disoccupazione, l’Italia sale al 6,5% e supera la media UE: 207 mila disoccupati in più in un anno"
+ },
+ "https://www.troisiinsight.it/2026/12/21/inflazione-novembre-2026-italia-europa/": {
+  "data": "2026-12-21",
+  "doi": "10.5281/zenodo.25719968",
+  "file": "troisi-troisiinsight-2026-12-21-111.pdf",
+  "id": 25719968,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "Inflazione, l’Italia resta al 5,6% mentre l’area euro scende al 3,7%. Luce e gas +40,1%, il rincaro più alto dell’UE"
+ },
+ "https://www.troisiinsight.it/2026/12/28/salari-orari-terzo-trimestre-2026-italia-europa/": {
+  "data": "2026-12-28",
+  "doi": "10.5281/zenodo.25720125",
+  "file": "troisi-troisiinsight-2026-12-28-114.pdf",
+  "id": 25720125,
+  "portale": "TroisiInsight",
+  "stato": "bozza",
+  "titolo": "Salari orari, l’Italia accelera al 3,6% come la media UE e torna sopra l’inflazione. Ma in cinque anni ha perso il 7,2% reale"
  }
 }
