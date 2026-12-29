@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Mercoledì 30 dicembre 2026 · 25,1 punti: il divario tra il tasso di occupazione delle persone di 20-64 anni senza e con limitazioni nelle attività per motivi di salute, Italia 2025 (UE-27 24,2) · Benessere organizzativo
+Articolo: https://www.benessereorganizzativo.it/divario-occupazionale-disabilita-italia-europa-2025/ (id 149, programmato per il 30/12/2026 alle 00:01)
+Verifica Eurostat (hlth_dlm200, unit=PC_PNT, lev_limit=SM_SEV, sex=T, aggiornato 16/12/2026; letto con fetch() nel browser): Italia 2025 25,1 (nessun flag; 2024 25,1 con rottura di serie «b»); UE-27 24,2 (2024 24,0); Romania 45,4; Slovenia 15,7; Italia 10ª su 26 Paesi con dato 2025 dal divario più ampio (Lussemburgo assente, Lituania provvisorio, Polonia bassa affidabilità). Limitazioni gravi: Italia 43,4, UE 46,1; moderate: Italia 14,6, UE 16,0. Uomini 29,0 (UE 27,1), donne 20,5 (UE 20,9). CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quanto pesa un problema di salute di lunga durata sulla possibilità di lavorare? In Italia, tra i 20 e i 64 anni, il tasso di occupazione di chi ha limitazioni nelle attività per motivi di salute è 25,1 punti più basso di quello di chi non ne ha. Nella media UE la distanza è di 24,2 punti: l'Italia è decima su 26 Paesi.
+
+Un secondo dato: per le persone con limitazioni gravi il divario italiano sale a 43,4 punti (UE 46,1).
+
+L'analisi completa di Benessere organizzativo, su dati Eurostat 2025:
+https://www.benessereorganizzativo.it/divario-occupazionale-disabilita-italia-europa-2025/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #BenessereOrganizzativo #Disabilità #Eurostat
+
+===== b) INSTAGRAM =====
+In Italia, tra i 20 e i 64 anni, il tasso di occupazione di chi ha limitazioni nelle attività per motivi di salute è 25,1 punti più basso di quello di chi non ne ha. Nella media UE il divario è di 24,2 punti. Con limitazioni gravi sale a 43,4 punti.
+
+Fonte: Eurostat (hlth_dlm200), 2025 · analisi completa su benessereorganizzativo.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #disabilità #lavoro #inclusione #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 25,1 punti
+In Italia il tasso di occupazione delle persone con limitazioni per motivi di salute è 25,1 punti sotto quello di chi non ne ha (UE 24,2).
+👉 https://www.benessereorganizzativo.it/divario-occupazionale-disabilita-italia-europa-2025/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: benessereorganizzativo.it/divario-occupazionale-disabilita-italia-europa-2025/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+Per l'Italia Eurostat segnala una rottura di serie nel 2024: il divario passa da 15,9 (2023) a 25,1, ma il salto non è un peggioramento dimostrato e non si può confrontare con gli anni prima. La limitazione è dichiarata dall'intervistato (indicatore GALI), quindi non coincide con la disabilità certificata ai fini della legge 68/1999. Il divario è una differenza tra tassi: non dice da solo quante persone con limitazioni lavorano. Il titolo dell'articolo è lungo.
