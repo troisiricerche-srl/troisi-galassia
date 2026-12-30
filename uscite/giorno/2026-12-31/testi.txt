@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Giovedì 31 dicembre 2026 · 49,8%: le persone di 16-74 anni che hanno fatto acquisti online negli ultimi tre mesi, Italia 2026 (UE-27 65,4%) · Digitalizzazione nella PA
+Articolo: https://www.digitalizzazionenellapa.it/2026/12/31/acquisti-online-italia-europa-2026/ (id 439, programmato per il 31/12/2026 alle 00:01)
+Verifica Eurostat (isoc_ec_ib20, indic_is=I_BUY3, unit=PC_IND, ind_type=IND_TOTAL, aggiornato 17/12/2026; letto con fetch() nel browser): Italia 2026 49,82 (nessun flag; 2025 43,79; 2020 31,42); UE-27 2026 65,38 (2025 62,35); Irlanda 88,07; Bulgaria 43,66; Romania 48,08; Italia 25ª su 27. Ultimi 12 mesi (I_BLT12): Italia 59,6, UE 75,7. CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quanti italiani comprano online? Nel 2026 ha fatto almeno un acquisto su internet negli ultimi tre mesi il 49,8% delle persone tra 16 e 74 anni, contro il 65,4% della media UE. In un anno la quota italiana è salita di 6,0 punti, il doppio di quella europea, ma l'Italia resta 25ª su 27 Paesi, davanti solo a Romania e Bulgaria.
+
+Un secondo dato: la distanza più ampia è tra i 45 e i 54 anni, 52,5% contro 69,3%.
+
+L'analisi completa di Digitalizzazione nella PA, su dati Eurostat 2026:
+https://www.digitalizzazionenellapa.it/2026/12/31/acquisti-online-italia-europa-2026/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #DigitalizzazioneNellaPA #Ecommerce #Eurostat
+
+===== b) INSTAGRAM =====
+Nel 2026 il 49,8% degli italiani tra 16 e 74 anni ha fatto acquisti online negli ultimi tre mesi, contro il 65,4% della media UE. In un anno la quota è salita di 6 punti, ma l'Italia resta 25ª su 27 Paesi.
+
+Fonte: Eurostat (isoc_ec_ib20), 2026 · analisi completa su digitalizzazionenellapa.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #ecommerce #acquistionline #digitale #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 49,8%
+Nel 2026 il 49,8% degli italiani tra 16 e 74 anni ha fatto acquisti online negli ultimi tre mesi (UE 65,4%).
+👉 https://www.digitalizzazionenellapa.it/2026/12/31/acquisti-online-italia-europa-2026/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: digitalizzazionenellapa.it/2026/12/31/acquisti-online-italia-europa-2026/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+L'indicatore conta chi ha fatto almeno un acquisto online negli ultimi tre mesi: non dice quanto si spende né con che frequenza. Il tema era già stato trattato il 6 agosto 2026 con i dati 2025: qui la novità è il dato 2026 (+6,0 punti). La media UE ha una stima nel 2020 e una rottura di serie nel 2021. L'Austria scende di 9 punti in un anno, un movimento anomalo non commentato.
