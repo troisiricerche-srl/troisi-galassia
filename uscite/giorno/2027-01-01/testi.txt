@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Venerdì 1 gennaio 2027 · 943 km: i chilometri percorsi in treno in media da ogni abitante, Italia 2025 (10ª su 24 Paesi UE con dati; media UE-27 2025 non pubblicata) · Dibattito Pubblico
+Articolo: https://www.dibattito-pubblico.it/2027/01/01/treni-passeggeri-km-italia-europa-2025/ (id 101, programmato per il 01/01/2027 alle 00:01)
+Verifica Eurostat (rail_pa_total, unit=MIO_PKM, aggiornato 14/12/2026; demo_gind, indic_de=AVG, aggiornato 26/11/2026; letti con fetch() nel browser): Italia 2025 55.566 milioni di passeggeri-km / 58.943.146 abitanti (popolazione media, provvisoria) = 942,7 → 943 km; 2019 56.586 milioni (−1,8%); passeggeri 844,1 milioni (2019 898,5, −6,1%); Francia 1.603, Germania 1.338, Spagna 775 km per abitante; UE-27 passeggeri-km 2023 +4,2% sul 2019, Italia 2023 −3,2%. CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Quanto viaggiano in treno gli italiani? Nel 2025 ogni abitante ha percorso in media 943 km su rotaia: decimo valore su 24 Paesi UE con dati, lontano da Francia (1.603 km) e Germania (1.338 km) ma davanti alla Spagna (775 km). Il traffico complessivo resta però l'1,8% sotto il 2019, mentre in Spagna è cresciuto del 32,7% e in Francia del 18,3%.
+
+Un secondo dato: i passeggeri trasportati in Italia sono stati 844 milioni, il 6,1% in meno del 2019.
+
+L'analisi completa di Dibattito Pubblico, su dati Eurostat 2025:
+https://www.dibattito-pubblico.it/2027/01/01/treni-passeggeri-km-italia-europa-2025/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #DibattitoPubblico #Treni #Eurostat
+
+===== b) INSTAGRAM =====
+Nel 2025 ogni italiano ha percorso in media 943 km in treno: decimo valore su 24 Paesi UE, dietro Francia (1.603) e Germania (1.338), davanti alla Spagna (775). Il traffico ferroviario resta l'1,8% sotto il 2019.
+
+Fonte: Eurostat (rail_pa_total), 2025 · analisi completa su dibattito-pubblico.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #treni #ferrovie #infrastrutture #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 943 km
+Nel 2025 ogni italiano ha percorso in media 943 km in treno, decimo valore su 24 Paesi UE; il traffico resta l'1,8% sotto il 2019.
+👉 https://www.dibattito-pubblico.it/2027/01/01/treni-passeggeri-km-italia-europa-2025/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: dibattito-pubblico.it/2027/01/01/treni-passeggeri-km-italia-europa-2025/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+Eurostat non pubblica ancora la media UE-27 per il 2025 (ultima 2023) né il dato del Belgio: il confronto 2025 è tra Paesi, non con la media europea. I km per abitante sono un nostro calcolo (passeggeri-km / popolazione media, dato italiano 2025 provvisorio). Rotture di serie 2024 per Ungheria (prima in classifica) e Paesi Bassi. Il confronto con il 2019 non dice nulla sulle cause (offerta, prezzi, lavoro a distanza): nessun nesso causale è indicato.
