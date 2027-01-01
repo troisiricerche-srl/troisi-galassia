@@ -141,13 +141,12 @@ def bozze(n):
     print(f'Articoli da depositare in questo giro: {len(nuovi)}')
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page()
-        for a in nuovi:
-            rid = orfane.pop(a['title'], None)
-            if not rid:
-                rid = http('POST', f'{API}/records', metadati(a))['id']
-            def leggi_doi(x):
-                return (x.get('doi') or (x.get('metadata') or {}).get('doi')
-                        or ((x.get('pids') or {}).get('doi') or {}).get('identifier') or x.get('identifier'))
+        def leggi_doi(x):
+            return (x.get('doi') or (x.get('metadata') or {}).get('doi')
+                    or ((x.get('pids') or {}).get('doi') or {}).get('identifier') or x.get('identifier'))
+
+        def prepara(rid, a, nome):
+            """DOI prenotato e PDF caricato nella bozza rid; restituisce il DOI."""
             doi = leggi_doi(http('GET', f'{API}/records/{rid}/draft'))
             if not doi:
                 doi = leggi_doi(http('POST', f'{API}/records/{rid}/draft/pids/doi')) or leggi_doi(http('GET', f'{API}/records/{rid}/draft'))
@@ -156,13 +155,41 @@ def bozze(n):
             # file già presenti nella bozza (giro interrotto): si tolgono prima di ricaricare
             for f in http('GET', f'{API}/records/{rid}/draft/files').get('entries', []):
                 http('DELETE', f"{API}/records/{rid}/draft/files/{f['key']}")
-            a['doi'] = doi
+            http('POST', f'{API}/records/{rid}/draft/files', [{'key': nome}])
+            try:
+                http('PUT', f'{API}/records/{rid}/draft/files/{nome}/content', (OUT / nome).read_bytes(), 'application/octet-stream')
+            except SystemExit as e:
+                # Zenodo lento: il primo invio è andato in timeout ed è ancora in corso dal suo lato
+                if 'already being uploaded' not in str(e):
+                    raise
+                print(f'::warning::{nome}: caricamento ancora in corso su Zenodo, attendo', flush=True)
+            for tent in range(6):
+                time.sleep(5 if tent == 0 else 20)
+                try:
+                    http('POST', f'{API}/records/{rid}/draft/files/{nome}/commit')
+                    break
+                except SystemExit as e:
+                    if tent == 5 or not re.search(r'ERRORE (400|404|409)', str(e)):
+                        raise
+            return doi
+
+        for a in nuovi:
             nome = f"troisi-{a['sito'].split('.')[0]}-{a['date'][:10]}-{a['id']}.pdf"
             pg.set_content(P.pagina(a), wait_until='load')
             pg.pdf(path=str(OUT / nome), format='A4', print_background=True, prefer_css_page_size=True)
-            http('POST', f'{API}/records/{rid}/draft/files', [{'key': nome}])
-            http('PUT', f'{API}/records/{rid}/draft/files/{nome}/content', (OUT / nome).read_bytes(), 'application/octet-stream')
-            http('POST', f'{API}/records/{rid}/draft/files/{nome}/commit')
+            rid = orfane.pop(a['title'], None)
+            if rid:
+                try:
+                    doi = prepara(rid, a, nome)
+                except SystemExit as e:
+                    # bozza orfana rimasta con un file bloccato su Zenodo: la si lascia (mai pubblicata, DOI non registrato)
+                    # e se ne crea una nuova per lo stesso articolo
+                    print(f'::warning::Bozza orfana {rid} non riutilizzabile ({str(e).splitlines()[0]}): ne creo una nuova', flush=True)
+                    rid = None
+            if not rid:
+                rid = http('POST', f'{API}/records', metadati(a))['id']
+                doi = prepara(rid, a, nome)
+            a['doi'] = doi
             reg[a['link']] = {'id': rid, 'doi': doi, 'stato': 'bozza', 'file': nome, 'titolo': a['title'],
                               'portale': a['portale'], 'data': a['date'][:10]}
             salva_reg(reg)
