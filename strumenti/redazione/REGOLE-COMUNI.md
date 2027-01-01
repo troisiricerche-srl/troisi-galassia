@@ -49,7 +49,8 @@ Le regole del singolo sito sono nel file `<dominio>.md` di questa cartella e si 
   `https://ec.europa.eu/eurostat/databrowser/view/<codice>/default/table`.
 - Grafici: font di sistema, virgola decimale, etichette senza sovrapposizioni, colori del sito (vedi file del sito).
 - Genera SVG e HTML con uno script Python nel container; prima di pubblicare converti in PNG (playwright) e guardalo.
-- Nessun ™/® negli articoli dei portali, nessuna nota su AI, nessuna call to action.
+- ™ sui marchi depositati, anche negli articoli dei portali: Il dato è tratto™, CustomerPA™, IBO Score™ (decisione di Andrea del 22/12/2026).
+  Mai ®; niente ™ sugli altri nomi, nei domini, negli hashtag e negli indirizzi email. Nessuna nota su AI, nessuna call to action.
   Nomi: Mappatura delle Competenze, Registro delle Competenze, TR-Index, ITP (mai Skillprint, Skillmark, T-Index).
   Mai il motto privato di Andrea. Mai la parola «galassia».
 - Titolo con il dato chiave, slug breve, excerpt di 1-2 frasi, `comment_status` e `ping_status` "closed".

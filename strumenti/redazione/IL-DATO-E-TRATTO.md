@@ -54,16 +54,18 @@ Repository: uscite/<aaaa-mm-gg di martedì>/ con slide JPG e reel.mp4, commit «
 Mac: `ildatoetratto.it/carosello-linkedin/<aaaa-mm-gg di martedì>/`: carosello.pdf, testo-linkedin.txt, primo-commento-linkedin.txt,
 testi-instagram-facebook.txt (con i primi commenti), reel.mp4, whatsapp/ con le slide JPG e messaggio-whatsapp.txt.
 
-## 7. Programmazione per martedì 09:00 (3 clic di Andrea: reel.mp4, le slide JPG, carosello.pdf)
-Prima di chiedere un clic: tabs_context; se il pannello è nascosto chiedi Cmd+Shift+B.
+## 7. Programmazione per martedì 09:00 (nessun clic di Andrea)
+Decisione di Andrea del 09/12/2026: «fai sempre tutto tu». I file li carica Claude da Claude in Chrome,
+con il metodo di DATO-DI-OGGI.md, punto 6 (intercetta l'input file, poi `file_upload`; file sotto i 10 MB, altrimenti ricomprimi).
+Se il caricamento non riesce, lascia i composer aperti con i testi e scrivi subito ad Andrea quale file manca.
 a) Reel Instagram – scheda 1: https://business.facebook.com/latest/reels_composer?asset_id=112947764837&business_id=4521979151462744 ;
-   «Pubblica su» SOLO @troisiricerche (Instagram); didascalia b) con clic nel campo e digitazione; Andrea «Aggiungi video» → reel.mp4;
+   «Pubblica su» SOLO @troisiricerche (Instagram); didascalia b) con clic nel campo e digitazione; «Aggiungi video» → carica reel.mp4;
    copertina = fotogramma con il titolo (cursore a circa 88/1000); Avanti → Avanti; remix «Non consentire»; «Programma» martedì 09:00
    (fuso Europe/Vienna = Roma); verifica in Contenuti › Programmati.
 b) Post Facebook – stessa scheda dopo la verifica: https://business.facebook.com/latest/composer?asset_id=112947764837&business_id=4521979151462744 ;
-   solo la pagina Troisi Ricerche; testo c); Andrea sceglie le slide JPG; «Programma» martedì 09:00; verifica in Programmati.
+   solo la pagina Troisi Ricerche; testo c); carica le slide JPG in ordine; «Programma» martedì 09:00; verifica in Programmati.
 c) LinkedIn – scheda 2: https://www.linkedin.com/company/1590415/admin/page-posts/published/?share=true ; «Altro» → «Aggiungi un documento»
-   → Andrea sceglie carosello.pdf → titolo «Il dato è tratto™ – <gg mese aaaa>» → «Fine» → clic su «Di cosa vorresti parlare?» e digita il testo a)
+   → carica carosello.pdf → titolo «Il dato è tratto™ – <gg mese aaaa>» → «Fine» → clic su «Di cosa vorresti parlare?» e digita il testo a)
    → icona orologio → martedì 09:00 (triple_click, Backspace ×15, 09:00) → Avanti → «Programma». Verifica «Visualizza tutti i post programmati».
 Se Andrea scrive «ferma», non programmare.
 
