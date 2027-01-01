@@ -1,0 +1,42 @@
+IL DATO DI OGGI · Sabato 2 gennaio 2027 · 53,8%: i giovani italiani di 16-24 anni che negli ultimi tre mesi hanno cercato online informazioni sulla salute, 2026 (UE-27 59,3%; Italia 21ª su 27 a pari merito con la Cechia) · Benessere Digitale Giovani
+Articolo: https://www.benesseredigitalegiovani.it/giovani-informazioni-salute-online-2026/ (id 179, programmato per il 02/01/2027 alle 00:01)
+Verifica Eurostat (isoc_ci_ac_i, indic_is=I_IHIF, ind_type=Y16_24, unit=PC_IND, aggiornato 17/12/2026, letto con fetch() nel browser): Italia 2026 53,75 → 53,8%; UE-27 59,28 → 59,3%; Italia 2025 57,64 (UE 56,69); Paesi Bassi 82,83 (primo); salute fisica (I_IHIFPH) IT 46,82 / UE 53,37; salute mentale (I_IHIFMH) IT 26,95 / UE 27,04; nessuna nota per IT e UE-27 nel 2026. CONFERMATO.
+
+===== a) LINKEDIN / FACEBOOK =====
+Dove cercano risposte i ragazzi quando hanno un dubbio sulla salute? Nel 2026 il 53,8% dei giovani italiani tra 16 e 24 anni ha cercato informazioni sulla salute su internet negli ultimi tre mesi, contro il 59,3% della media UE. L'Italia è al 21° posto su 27, a pari merito con la Cechia; in testa i Paesi Bassi con l'82,8%.
+
+Un secondo dato: sulla salute mentale la quota italiana è in linea con l'Europa, 27,0% contro 27,0%.
+
+L'analisi completa di Benessere Digitale Giovani, su dati Eurostat 2026:
+https://www.benesseredigitalegiovani.it/giovani-informazioni-salute-online-2026/
+
+Il dato di oggi: ogni mattina un dato ufficiale sull'Italia dai nostri osservatori. Ogni martedì «Il dato è tratto™» raccoglie la settimana.
+
+#IlDatoDiOggi #TroisiRicerche #ilDatoètratto #BenessereDigitale #Giovani #Salute
+
+===== b) INSTAGRAM =====
+Nel 2026 il 53,8% dei giovani italiani tra 16 e 24 anni ha cercato online informazioni sulla salute: nella media UE è il 59,3%. Sulla salute mentale, invece, l'Italia è in linea con l'Europa (27,0%).
+
+Fonte: Eurostat (isoc_ci_ac_i), 2026 · analisi completa su benesseredigitalegiovani.it (link nel primo commento 👇)
+
+Ogni mattina un dato ufficiale sull'Italia: canale WhatsApp «Il dato è tratto™», link in bio.
+
+#IlDatoDiOggi #ilDatoètratto #TroisiRicerche #dati #statistica #Italia #giovani #salute #benesseredigitale #Eurostat
+
+===== c) WHATSAPP =====
+📊 Il dato di oggi · 53,8%
+Nel 2026 il 53,8% dei giovani italiani di 16-24 anni ha cercato online informazioni sulla salute, contro il 59,3% della media UE.
+👉 https://www.benesseredigitalegiovani.it/giovani-informazioni-salute-online-2026/
+
+===== d) COMMENTI =====
+Facebook e LinkedIn
+1) 💬 Iscrivetevi al canale WhatsApp «Il dato è tratto™»: ogni mattina un dato ufficiale sull'Italia, ogni martedì la settimana in numeri.
+https://whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+2) 📲 Seguiteci anche su Instagram: ogni giorno il dato in 15 secondi.
+https://www.instagram.com/troisiricerche/
+
+Instagram
+📎 L'analisi completa: benesseredigitalegiovani.it/giovani-informazioni-salute-online-2026/ · 💬 Canale WhatsApp «Il dato è tratto™»: whatsapp.com/channel/0029VbE9Kx9DeONGCBFx5v42
+
+===== PUNTO DEBOLE =====
+L'indicatore complessivo italiano scende dal 57,6% del 2025 al 53,8% del 2026, mentre le due voci su salute fisica e mentale (rilevate solo dal 2025) crescono: sono indicatori distinti, ma la combinazione è insolita e il calo andrà confermato dalle prossime edizioni. Il 21° posto è a pari merito con la Cechia (entrambe 53,75). L'indicatore conta chi ha cercato almeno una volta in tre mesi: non dice nulla sulla qualità delle fonti né sullo stato di salute dei ragazzi.
